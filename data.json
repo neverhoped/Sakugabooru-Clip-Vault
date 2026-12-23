@@ -2784,9 +2784,12 @@
       "Debris",
       "Effects",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_242534",
@@ -2801,9 +2804,13 @@
       "Fire",
       "Debris",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Slice",
+      "Scythe"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318930",
@@ -2818,9 +2825,12 @@
       "Explosions",
       "Liquid",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Hand",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_324474",
@@ -2835,9 +2845,14 @@
       "Explosions",
       "Liquid",
       "Smears",
-      "Effects"
+      "Effects",
+      "Hair",
+      "Jumping",
+      "Knife",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_216586",
@@ -2852,9 +2867,12 @@
       "Liquid",
       "Morphing",
       "Cgi",
-      "Effects"
+      "Effects",
+      "Blood",
+      "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_215123",
@@ -2869,9 +2887,13 @@
       "Background animation",
       "Debris",
       "Sparks",
-      "Smoke"
+      "Smoke",
+      "Explosions",
+      "Mecha",
+      "Dash"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323706",
@@ -2886,9 +2908,13 @@
       "Liquid",
       "Rotation",
       "Smears",
-      "Wind"
+      "Wind",
+      "Blood",
+      "Smoke",
+      "Character acting"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323017",
@@ -2903,9 +2929,13 @@
       "Debris",
       "Liquid",
       "Smoke",
-      "Hair"
+      "Hair",
+      "Gun",
+      "Shooting",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323085",
@@ -2920,9 +2950,11 @@
       "Fire",
       "Explosions",
       "Creatures",
-      "Smears"
+      "Smears",
+      "Beams"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323058",
@@ -2937,9 +2969,12 @@
       "Ice",
       "Liquid",
       "Sparks",
-      "Character acting"
+      "Character acting",
+      "Hair",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323069",
@@ -2954,9 +2989,12 @@
       "Creatures",
       "Liquid",
       "Smears",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_323073",
@@ -2970,9 +3008,11 @@
       "Character acting",
       "Hair",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Scythe"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_319468",
@@ -2985,9 +3025,12 @@
     "tags": [
       "Smears",
       "Sparks",
-      "Effects"
+      "Effects",
+      "Hammer",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_322540",
@@ -3002,9 +3045,11 @@
       "Lightning",
       "Running",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_322544",
@@ -3019,9 +3064,13 @@
       "Fire",
       "Explosions",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Beams",
+      "Debris",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_231389",
@@ -3034,9 +3083,12 @@
     "tags": [
       "Character acting",
       "Fabric",
-      "Effects"
+      "Effects",
+      "Eye",
+      "Hair"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_231379",
@@ -3050,9 +3102,11 @@
       "Fire",
       "Lightning",
       "Character acting",
-      "Effects"
+      "Effects",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_231382",
@@ -3067,9 +3121,11 @@
       "Explosions",
       "Impact frames",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273647",
@@ -3084,9 +3140,11 @@
       "Impact frames",
       "Rotation",
       "Smears",
-      "Debris"
+      "Debris",
+      "Character acting"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_320813",
@@ -3101,9 +3159,13 @@
       "Fire",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Chains",
+      "Blood",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_320994",
@@ -3118,9 +3180,12 @@
       "Fire",
       "Impact frames",
       "Morphing",
-      "Creatures"
+      "Creatures",
+      "Chains",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_321460",
@@ -3135,9 +3200,13 @@
       "Liquid",
       "Morphing",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Chains",
+      "Blood",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_321477",
@@ -3152,9 +3221,11 @@
       "Lightning",
       "Flying",
       "Impact frames",
-      "Creatures"
+      "Creatures",
+      "Knife"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_321480",
@@ -3169,9 +3240,11 @@
       "Lightning",
       "Liquid",
       "Smears",
-      "Wind"
+      "Wind",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_321859",
@@ -3186,9 +3259,11 @@
       "Beams",
       "Lightning",
       "Smears",
-      "Wind"
+      "Wind",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_321863",
@@ -3201,7 +3276,8 @@
     "tags": [
       "Character acting"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_322182",
@@ -3216,9 +3292,11 @@
       "Lightning",
       "Liquid",
       "Smears",
-      "Debris"
+      "Debris",
+      "Chains"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318288",
@@ -3232,9 +3310,12 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Hammer",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_118605",
@@ -3248,9 +3329,11 @@
       "Fire",
       "Impact frames",
       "Effects",
-      "Fabric"
+      "Fabric",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_118602",
@@ -3267,7 +3350,8 @@
       "Smears",
       "Character acting"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_272038",
@@ -3282,9 +3366,13 @@
       "Fire",
       "Liquid",
       "Crying",
-      "Smears"
+      "Smears",
+      "Knife",
+      "Hand",
+      "Character acting"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_296228",
@@ -3299,9 +3387,11 @@
       "Fire",
       "Impact frames",
       "Creatures",
-      "Smears"
+      "Smears",
+      "Mecha"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_284733",
@@ -3315,9 +3405,13 @@
       "Fighting",
       "Debris",
       "Sparks",
-      "Background animation"
+      "Background animation",
+      "Sword",
+      "Mecha",
+      "Dash"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_300421",
@@ -3332,9 +3426,12 @@
       "Running",
       "Liquid",
       "Smears",
-      "Character acting"
+      "Character acting",
+      "Eye",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_300511",
@@ -3349,9 +3446,11 @@
       "Explosions",
       "Fire",
       "Impact frames",
-      "Vehicle"
+      "Vehicle",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_299593",
@@ -3366,9 +3465,12 @@
       "Flying",
       "Lightning",
       "Itano circus",
-      "Impact frames"
+      "Impact frames",
+      "Beams",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_299554",
@@ -3385,7 +3487,8 @@
       "Impact frames",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_300834",
@@ -3400,9 +3503,11 @@
       "Running",
       "Rotation",
       "Impact frames",
-      "Cgi"
+      "Cgi",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_203659",
@@ -3417,9 +3522,13 @@
       "Lightning",
       "Animals",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Slice",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_143217",
@@ -3434,9 +3543,12 @@
       "Fire",
       "Running",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Knife",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_285763",
@@ -3451,9 +3563,12 @@
       "Impact frames",
       "Rotation",
       "Liquid",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_283688",
@@ -3468,9 +3583,11 @@
       "Performance",
       "Character acting",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Instruments"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318762",
@@ -3485,9 +3602,11 @@
       "Fire",
       "Creatures",
       "Running",
-      "Smears"
+      "Smears",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318028",
@@ -3502,9 +3621,11 @@
       "Creatures",
       "Rotation",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318133",
@@ -3520,7 +3641,8 @@
       "Smoke",
       "Effects"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289580",
@@ -3535,9 +3657,13 @@
       "Creatures",
       "Impact frames",
       "Running",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Jumping",
+      "Animals"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_314964",
@@ -3551,9 +3677,12 @@
       "Fighting",
       "Creatures",
       "Liquid",
-      "Effects"
+      "Effects",
+      "Gun",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_308234",
@@ -3568,9 +3697,12 @@
       "Liquid",
       "Smears",
       "Smoke",
-      "Cgi"
+      "Cgi",
+      "Beams",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318431",
@@ -3585,9 +3717,12 @@
       "Liquid",
       "Smears",
       "Debris",
-      "Smoke"
+      "Smoke",
+      "Gun",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_318287",
@@ -3602,9 +3737,11 @@
       "Falling",
       "Flying",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Hammer"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_295427",
