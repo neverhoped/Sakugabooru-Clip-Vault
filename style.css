@@ -178,3 +178,5 @@ body.only-series #series,body.only-animators #animators{display:block;padding-to
 }
 @media(hover:none){.side{opacity:1}.keys{display:none}.card:not(.wide) .tools button:not(.saved):not(.adm){display:none}.card .tools{opacity:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#dl .big{width:100%;margin:16px 0;-webkit-touch-callout:default}#dl ol{margin:0 0 16px;padding-left:22px;display:grid;gap:10px}
+.phone[hidden]{display:none}@media(hover:hover) and (pointer:fine){.phone{display:none}}

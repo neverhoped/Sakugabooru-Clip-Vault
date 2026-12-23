@@ -242,7 +242,7 @@ function openClip(v) {
   $('srcLink').href = v.post ? `https://www.sakugabooru.com/post/show/${v.post}` : v.link || '#';
   const st = $('still'); st.style.visibility = ''; st.dataset.full = v.full; st.src = v.thumb;
   $('screen').classList.remove('live'); $('fail').hidden = true; tx.clearRect(0, 0, trail.width, trail.height);
-  $('deck').hidden = !v.video;
+  $('deck').hidden = $('dlBtn').hidden = !v.video;
   if (v.video) { V.src = v.video; V.loop = !reel; V.play().catch(() => {}); } else { stopVideo(); failed('This one can’t play here.'); }
   drawMarks(); drawSave(); drawStrip();
   P.scrollTop = 0;
@@ -250,7 +250,7 @@ function openClip(v) {
 function stopVideo() { V.pause(); V.removeAttribute('src'); V.load(); }
 function closeClip() {
   if (!P.open) return;
-  P.close(); stopVideo(); now = null; queue = []; setReel(false);
+  $('dl').close(); P.close(); stopVideo(); now = null; queue = []; setReel(false);
   document.documentElement.style.overflow = '';
 }
 function leave() { const h = base.kind ? url(base.kind, base.val).replace(/\/$/, '') : '#/'; history.replaceState(null, '', h); route(); }
@@ -330,6 +330,19 @@ const playable = () => views.filter(v => v.video && !v.video.includes('cdn.disco
 const any = a => a[Math.floor(Math.random() * a.length)];
 const visit = v => { if (v) location.hash = url('clip', v.id); };
 
+/* ───────── Download on phones ─────────
+   Sakugabooru doesn't let other sites fetch its files, so a script can't save them.
+   Holding a real link to the video can: the phone's own browser does the download. */
+const iPhone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+function download(v) {
+  $('dlLink').href = v.video;
+  $('dlSteps').innerHTML = (iPhone
+    ? ['Hold the button above until a menu opens.', 'Tap <b>Download Linked File</b>. The video goes to Downloads in the Files app.', 'To get it in Photos, open it in Files, tap Share, then <b>Save Video</b>.']
+    : ['Hold the button above until a menu opens.', 'Tap <b>Download link</b>. The video goes to your Downloads folder.']).map(s => `<li>${s}</li>`).join('');
+  $('dlBrowser').textContent = iPhone ? 'Safari' : 'Chrome';
+  $('dl').showModal();
+}
+
 /* ───────── Manage ───────── */
 const newId = () => 'c_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
 const today = () => { const d = new Date(); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-'); };
@@ -398,6 +411,7 @@ const DO = {
   trails: () => { trails = !trails; lastFrame = -1; document.querySelector('[data-do=trails]').setAttribute('aria-pressed', trails); },
   ink: () => document.querySelector('[data-do=ink]').setAttribute('aria-pressed', $('screen').classList.toggle('ink')),
   in: () => setMark(0), out: () => setMark(1), reelmode: () => setReel(!reel),
+  download, closedl: () => $('dl').close(),
   save, edit, delete: remove, copy: v => copy(v.link, 'Clip link copied'), share: () => copy(location.href, 'Page link copied')
 };
 document.addEventListener('click', e => {
@@ -412,7 +426,7 @@ V.addEventListener('click', toggle);
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   if (!P.open) { if (e.key === '/' && !document.querySelector('dialog[open]') && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('search').focus(); } return; }
-  if ($('edit').open) return;
+  if ($('edit').open || $('dl').open) return;
   if (/^( |Enter)$/.test(e.key) && document.activeElement.closest('a,button') && document.activeElement.matches(':focus-visible')) return;
   const f = { ' ': toggle, ArrowLeft: () => step(-1), ArrowRight: () => step(1), ArrowUp: () => go(-1), ArrowDown: () => go(1), t: DO.trails, k: DO.ink, i: DO.in, o: DO.out, s: () => save(now) }[e.key.length > 1 ? e.key : e.key.toLowerCase()];
   if (f) { e.preventDefault(); f(); }

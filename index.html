@@ -102,9 +102,16 @@
     </div>
   </div>
   <div class="pfoot"><div class="chips" id="pTags"></div>
-    <div class="row"><button class="txt" data-do="save" id="saveBtn">Save</button><button class="txt" data-do="copy">Copy clip link</button><button class="txt" data-do="share">Copy page link</button><a class="txt" id="srcLink" target="_blank" rel="noopener">Open source</a><button class="txt adm" data-do="edit">Edit</button><button class="txt adm" data-do="delete">Delete</button></div></div>
+    <div class="row"><button class="txt phone" data-do="download" id="dlBtn">Download video</button><button class="txt" data-do="save" id="saveBtn">Save</button><button class="txt" data-do="copy">Copy clip link</button><button class="txt" data-do="share">Copy page link</button><a class="txt" id="srcLink" target="_blank" rel="noopener">Open source</a><button class="txt adm" data-do="edit">Edit</button><button class="txt adm" data-do="delete">Delete</button></div></div>
   <div id="strip"></div>
   <p class="keys"><kbd>Space</kbd> play <kbd>←</kbd> <kbd>→</kbd> one frame <kbd>↑</kbd> <kbd>↓</kbd> other clip <kbd>T</kbd> trails <kbd>K</kbd> ink <kbd>I</kbd> <kbd>O</kbd> loop part <kbd>S</kbd> save</p>
+</dialog>
+
+<dialog id="dl" class="sheet" aria-labelledby="dTitle">
+  <div class="phead"><h2 id="dTitle">Download video</h2><button class="ico" data-do="closedl" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <a class="big" id="dlLink" target="_blank" rel="noopener">Hold this button</a>
+  <ol id="dlSteps"></ol>
+  <p>Opened this page inside Discord or another app? Open it in <span id="dlBrowser"></span> first.</p>
 </dialog>
 
 <dialog id="manage" class="sheet" aria-labelledby="mTitle">
