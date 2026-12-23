@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clip frames</title>
+<style>
+body{margin:0;padding:4px;background:#111;color:#fff;font:13px system-ui,sans-serif}
+section{margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+video{width:100%;aspect-ratio:16/9;background:#000;object-fit:contain}
+</style>
+</head>
+<body>
+<div id="status">Loading...</div>
+<main id="main"></main>
+<script>
+// frames.html?start=0&count=3 shows 8 moments from each imported clip
+const q = new URLSearchParams(location.search);
+const start = +q.get('start') || 0, count = +q.get('count') || 3, N = 8;
+fetch('./data.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(data => {
+  const list = data.filter(c => c.id.startsWith('sb_'));
+  const shown = list.slice(start, start + count);
+  let left = shown.length * N, failed = 0;
+  const report = () => { document.getElementById('status').textContent = `Clips ${start + 1}-${start + shown.length} of ${list.length} · ${left ? left + ' frames loading' : 'ready'}${failed ? ' · ' + failed + ' failed' : ''}`; };
+  shown.forEach((c, i) => {
+    const s = document.createElement('section');
+    const h = document.createElement('div');
+    h.textContent = `#${start + i} · ${c.id} · ${c.anime}`;
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    for (let n = 0; n < N; n++) {
+      const v = document.createElement('video');
+      v.muted = true;
+      v.preload = 'auto';
+      let done = false;
+      const finish = bad => { if (done) return; done = true; left--; if (bad) failed++; report(); };
+      v.onloadedmetadata = () => { v.currentTime = v.duration * (n + 0.5) / N; };
+      v.onseeked = () => finish(false);
+      v.onerror = () => finish(true);
+      v.src = c.discordLink;
+      grid.appendChild(v);
+    }
+    s.append(h, grid);
+    document.getElementById('main').appendChild(s);
+  });
+  report();
+});
+</script>
+</body>
+</html>
