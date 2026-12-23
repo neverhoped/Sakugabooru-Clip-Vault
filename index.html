@@ -2,963 +2,147 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="favicon-32.png" type="image/png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clip Vault</title>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* ═══════════════════════════════════════
-   THEME SYSTEM
-   ═══════════════════════════════════════ */
-:root, [data-theme="dark"] {
-  --bg: #06060a;
-  --bg-glass: rgba(14, 14, 22, 0.55);
-  --bg-glass-solid: rgba(14, 14, 22, 0.8);
-  --bg-glass-hover: rgba(22, 22, 36, 0.6);
-  --bg-input: rgba(10, 10, 18, 0.7);
-  --border: rgba(255,255,255,0.08);
-  --border-hover: rgba(255,255,255,0.16);
-  --border-accent: rgba(120, 160, 255, 0.3);
-  --accent: #7ba4f7;
-  --accent-2: #c084fc;
-  --accent-3: #34d399;
-  --accent-soft: rgba(123, 164, 247, 0.12);
-  --accent-glow: rgba(123, 164, 247, 0.06);
-  --text: #e8e6f0;
-  --text-2: #9895a8;
-  --text-3: #5c5970;
-  --text-4: #36343f;
-  --red: #f47272;
-  --green: #4ade80;
-  --glass-blur: 20px;
-  --glass-shadow: 0 8px 32px rgba(0,0,0,0.4);
-  --mesh-1: radial-gradient(ellipse 80% 60% at 10% 20%, rgba(123,164,247,0.08) 0%, transparent 60%);
-  --mesh-2: radial-gradient(ellipse 60% 80% at 85% 75%, rgba(192,132,252,0.06) 0%, transparent 60%);
-  --mesh-3: radial-gradient(ellipse 50% 50% at 50% 10%, rgba(52,211,153,0.04) 0%, transparent 50%);
-  --dot-color: rgba(255, 255, 255, 0.8);
-  --line-color: rgba(255, 255, 255, 0.8);
-}
-
-[data-theme="light"] {
-  --bg: #f0eff5;
-  --bg-glass: rgba(255, 255, 255, 0.5);
-  --bg-glass-solid: rgba(255, 255, 255, 0.75);
-  --bg-glass-hover: rgba(255, 255, 255, 0.65);
-  --bg-input: rgba(255, 255, 255, 0.6);
-  --border: rgba(0,0,0,0.08);
-  --border-hover: rgba(0,0,0,0.15);
-  --border-accent: rgba(50, 90, 200, 0.25);
-  --accent: #3b6de8;
-  --accent-2: #8b5cf6;
-  --accent-3: #059669;
-  --accent-soft: rgba(59, 109, 232, 0.1);
-  --accent-glow: rgba(59, 109, 232, 0.05);
-  --text: #111019;
-  --text-2: #555068;
-  --text-3: #8e8aa0;
-  --text-4: #c5c2d0;
-  --red: #e04040;
-  --green: #16a34a;
-  --glass-blur: 24px;
-  --glass-shadow: 0 4px 24px rgba(0,0,0,0.08);
-  --mesh-1: radial-gradient(ellipse 80% 60% at 10% 20%, rgba(59,109,232,0.07) 0%, transparent 60%);
-  --mesh-2: radial-gradient(ellipse 60% 80% at 85% 75%, rgba(139,92,246,0.05) 0%, transparent 60%);
-  --mesh-3: radial-gradient(ellipse 50% 50% at 50% 10%, rgba(5,150,105,0.04) 0%, transparent 50%);
-  --dot-color: rgba(59, 109, 232, 0.12);
-  --line-color: rgba(59, 109, 232, 0.025);
-}
-
-/* ═══════════════════════════════════════
-   BASE
-   ═══════════════════════════════════════ */
-* { margin:0; padding:0; box-sizing:border-box; }
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Sora', sans-serif;
-  min-height: 100vh;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
-::selection { background: var(--accent); color: white; }
-
-/* Mesh gradient BG */
-.mesh-bg {
-  position: fixed; inset: 0; z-index: -3; pointer-events: none;
-  background: var(--bg);
-}
-.mesh-bg::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: var(--mesh-1), var(--mesh-2), var(--mesh-3);
-  animation: meshShift 30s ease-in-out infinite alternate;
-}
-@keyframes meshShift {
-  0% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.8; transform: scale(1.05) translate(10px, -10px); }
-  100% { opacity: 1; transform: scale(1) translate(-5px, 5px); }
-}
-
-/* Noise grain */
-body::after {
-  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999; opacity: 0.02;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 128px;
-}
-
-#bgCanvas { position: fixed; inset: 0; z-index: -2; pointer-events: none; }
-
-/* Glass mixin via classes */
-.glass {
-  background: var(--bg-glass);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
-  border: 1px solid var(--border);
-  box-shadow: var(--glass-shadow);
-}
-
-/* Smooth theme transition */
-*, *::before, *::after {
-  transition: background 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s, opacity 0.3s;
-}
-
-/* ═══════════════════════════════════════
-   HEADER
-   ═══════════════════════════════════════ */
-.header {
-  position: sticky; top: 0; z-index: 100;
-  background: var(--bg-glass-solid);
-  backdrop-filter: blur(30px) saturate(1.4);
-  -webkit-backdrop-filter: blur(30px) saturate(1.4);
-  border-bottom: 1px solid var(--border);
-  padding: 0 2.5rem;
-}
-
-.header-bar { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-
-.logo { display: flex; align-items: center; gap: 0.7rem; }
-.logo-mark {
-  font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em;
-  background: linear-gradient(120deg,
-    #7ba4f7 0%,
-    #c084fc 25%,
-    #34d399 50%,
-    #f472b6 75%,
-    #7ba4f7 100%);
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-  animation: gradientFlow 6s linear infinite;
-  transition: none;
-}
-.logo-mark span { color: inherit; -webkit-text-fill-color: inherit; }
-@keyframes gradientFlow {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 300% 50%; }
-}
-[data-theme="light"] .logo-mark {
-  background: linear-gradient(120deg,
-    #3b6de8 0%,
-    #8b5cf6 25%,
-    #059669 50%,
-    #e11d74 75%,
-    #3b6de8 100%);
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.logo-divider { width: 1px; height: 16px; background: var(--border-hover); }
-.logo-sub { font-family: 'JetBrains Mono', monospace; font-size: 0.58rem; font-weight: 500; color: var(--text-3); letter-spacing: 0.1em; text-transform: uppercase; }
-
-.header-actions { display: flex; align-items: center; gap: 0.6rem; }
-
-.stat-pill {
-  font-size: 0.72rem; font-weight: 500;
-  color: var(--text-2); padding: 0.35rem 0.8rem;
-  border: 1px solid var(--border); border-radius: 100px;
-  background: var(--bg-glass);
-  backdrop-filter: blur(10px);
-  display: inline-flex; align-items: center; gap: 0.4rem;
-}
-.stat-pill strong {
-  color: transparent;
-  background: linear-gradient(120deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  font-weight: 700;
-}
-
-/* Shared button base */
-.hdr-btn {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 500;
-  letter-spacing: 0.04em; border-radius: 8px; cursor: pointer;
-  transition: all 0.15s ease; text-decoration: none;
-  display: flex; align-items: center; justify-content: center; gap: 0.35rem;
-}
-
-.hdr-btn-ghost {
-  color: var(--text-2); background: var(--bg-glass); border: 1px solid var(--border);
-  padding: 0.38rem 0.8rem;
-  backdrop-filter: blur(10px);
-}
-.hdr-btn-ghost:hover { color: var(--accent); border-color: var(--border-accent); background: var(--accent-soft); }
-.hdr-btn-ghost.active { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-
-.hdr-btn-accent {
-  color: white; background: var(--accent); border: 1px solid var(--accent);
-  padding: 0.38rem 0.8rem;
-}
-.hdr-btn-accent:hover { filter: brightness(1.15); box-shadow: 0 4px 16px rgba(123,164,247,0.25); }
-
-.hdr-btn-icon {
-  width: 30px; height: 30px; padding: 0;
-  color: var(--text-2); background: var(--bg-glass); border: 1px solid var(--border);
-  backdrop-filter: blur(10px);
-}
-.hdr-btn-icon svg { width: 15px; height: 15px; }
-.hdr-btn-icon:hover { color: var(--accent); border-color: var(--border-accent); }
-
-.btn-discord:hover { color: #5865F2 !important; border-color: rgba(88,101,242,0.4) !important; }
-
-/* Search row */
-.search-row { padding: 0.6rem 0 0.5rem; display: flex; gap: 0.6rem; align-items: center; }
-.search-field { flex: 1; position: relative; }
-.search-field svg { position: absolute; left: 0.8rem; top: 50%; transform: translateY(-50%); color: var(--text-3); width: 14px; height: 14px; }
-.search-field input {
-  width: 100%; padding: 0.55rem 0.85rem 0.55rem 2.3rem;
-  background: var(--bg-input); border: 1px solid var(--border); border-radius: 10px;
-  color: var(--text); font-family: 'Sora', sans-serif; font-size: 0.82rem; font-weight: 400;
-  outline: none; backdrop-filter: blur(10px);
-  transition: border-color 0.15s, box-shadow 0.15s;
-}
-.search-field input:focus { border-color: var(--border-accent); box-shadow: 0 0 0 3px var(--accent-glow); }
-.search-field input::placeholder { color: var(--text-4); font-weight: 300; }
-
-/* Breadcrumbs — soft pill nav */
-.breadcrumb-row { padding: 0 0 0.7rem; display: flex; align-items: center; gap: 0.3rem; font-size: 0.72rem; font-weight: 500; flex-wrap: wrap; }
-.bc-item {
-  color: var(--text-2); cursor: pointer;
-  padding: 0.28rem 0.75rem; border-radius: 100px;
-  background: var(--bg-glass); backdrop-filter: blur(10px);
-  border: 1px solid var(--border);
-  transition: all 0.15s;
-}
-.bc-item:hover { color: var(--accent); border-color: var(--border-accent); background: var(--accent-soft); transform: translateY(-1px); }
-.bc-item.current {
-  color: white; background: linear-gradient(120deg, var(--accent), var(--accent-2));
-  border-color: transparent; cursor: default;
-}
-.bc-item.current:hover { transform: none; }
-.bc-sep { color: var(--text-4); font-size: 0.7rem; user-select: none; opacity: 0.5; }
-
-/* ═══════════════════════════════════════
-   CONTENT
-   ═══════════════════════════════════════ */
-.content { padding: 1.5rem 2.5rem 5rem; max-width: 1400px; margin: 0 auto; }
-#main { transition: opacity 0.2s ease, transform 0.2s ease; }
-#main.transitioning { opacity: 0; transform: translateY(6px); }
-
-.section-label {
-  display: flex; align-items: baseline; gap: 0.6rem;
-  font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em;
-  color: var(--text);
-  margin-bottom: 1.2rem; padding-left: 2px;
-}
-.section-label .section-count {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.7rem; font-weight: 500;
-  color: var(--text-3);
-  padding: 0.15rem 0.6rem; border-radius: 100px;
-  background: var(--bg-glass); border: 1px solid var(--border);
-}
-
-/* ═══════════════════════════════════════
-   HERO (root landing view)
-   ═══════════════════════════════════════ */
-.hero {
-  position: relative;
-  padding: 3rem 0 2.2rem;
-  margin-bottom: 0.5rem;
-  overflow: hidden;
-}
-.hero-eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.62rem; font-weight: 500;
-  color: var(--text-3); letter-spacing: 0.2em; text-transform: uppercase;
-  margin-bottom: 0.85rem;
-  display: flex; align-items: center; gap: 0.6rem;
-}
-.hero-eyebrow::before {
-  content: ''; width: 24px; height: 1px;
-  background: linear-gradient(90deg, var(--accent), transparent);
-}
-.hero-title {
-  font-size: clamp(2.6rem, 6.5vw, 4.6rem);
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1;
-  margin-bottom: 1rem;
-  background: linear-gradient(120deg,
-    #7ba4f7 0%,
-    #c084fc 22%,
-    #34d399 44%,
-    #fbbf24 66%,
-    #f472b6 88%,
-    #7ba4f7 100%);
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-  animation: gradientFlow 9s linear infinite;
-}
-[data-theme="light"] .hero-title {
-  background: linear-gradient(120deg,
-    #3b6de8 0%,
-    #8b5cf6 22%,
-    #059669 44%,
-    #d97706 66%,
-    #e11d74 88%,
-    #3b6de8 100%);
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.hero-tagline {
-  font-size: 1rem; font-weight: 400;
-  color: var(--text-2); max-width: 540px;
-  line-height: 1.55;
-}
-.hero-meta {
-  display: flex; flex-wrap: wrap; gap: 0.55rem;
-  margin-top: 1.5rem;
-}
-.hero-chip {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.4rem 0.85rem; border-radius: 100px;
-  background: var(--bg-glass); backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  font-size: 0.72rem; font-weight: 500;
-  color: var(--text-2);
-}
-.hero-chip strong { color: var(--text); font-weight: 700; }
-.hero-chip .dot {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px var(--accent);
-  animation: pulse 2s ease-in-out infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.85); }
-}
-
-/* ═══════════════════════════════════════
-   COLLECTION CARDS (editorial tiles)
-   ═══════════════════════════════════════ */
-.folder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 2.5rem; }
-
-.folder {
-  background: var(--bg-glass); backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--border); border-radius: 18px;
-  cursor: pointer; overflow: hidden; position: relative;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.folder::before {
-  content: ''; position: absolute; inset: 0; border-radius: 18px;
-  background: linear-gradient(135deg, rgba(123,164,247,0.12) 0%, rgba(192,132,252,0.06) 50%, transparent 100%);
-  opacity: 0; transition: opacity 0.25s;
-  pointer-events: none; z-index: 2;
-}
-
-.folder:hover {
-  border-color: var(--border-hover);
-  transform: translateY(-4px);
-  box-shadow: 0 18px 50px rgba(0,0,0,0.3), 0 0 0 1px var(--border-accent);
-}
-.folder:hover::before { opacity: 1; }
-
-.folder-preview { width: 100%; height: 160px; display: flex; gap: 2px; overflow: hidden; background: rgba(0,0,0,0.25); position: relative; z-index: 1; }
-.folder-preview::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.6) 100%);
-  pointer-events: none;
-}
-.folder-preview img { flex: 1; min-width: 0; height: 100%; object-fit: cover; display: block; filter: brightness(0.8) saturate(0.85); transition: transform 0.4s ease, filter 0.3s ease; }
-.folder:hover .folder-preview img { filter: brightness(1) saturate(1.05); transform: scale(1.04); }
-.folder-preview-empty { flex: 1; height: 100%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(123,164,247,0.08), rgba(192,132,252,0.04)); }
-.folder-preview-empty svg { width: 28px; height: 28px; color: var(--text-3); opacity: 0.5; }
-
-.folder-info { padding: 0.95rem 1.1rem 1.05rem; display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; gap: 0.5rem; }
-.folder-info-left { min-width: 0; flex: 1; }
-.folder-name { font-weight: 600; font-size: 1rem; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: -0.01em; }
-.folder-count { font-size: 0.73rem; font-weight: 400; color: var(--text-3); margin-top: 0.18rem; }
-.folder-icon {
-  width: 30px; height: 30px; border-radius: 9px;
-  background: linear-gradient(135deg, var(--accent-soft), transparent);
-  border: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  transition: all 0.2s;
-}
-.folder-icon svg { width: 13px; height: 13px; color: var(--accent); }
-.folder:hover .folder-icon { background: linear-gradient(135deg, var(--accent), var(--accent-2)); border-color: transparent; }
-.folder:hover .folder-icon svg { color: white; }
-
-/* ═══════════════════════════════════════
-   CLIP CARDS (glass)
-   ═══════════════════════════════════════ */
-.clip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
-.clip-wrapper { position: relative; }
-
-.clip-action-btns { display: none; position: absolute; top: 8px; right: 8px; z-index: 5; gap: 0.3rem; }
-.admin-active .clip-action-btns { display: flex; }
-.clip-btn {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.55rem; font-weight: 600;
-  padding: 0.2rem 0.5rem; border-radius: 5px; cursor: pointer;
-  letter-spacing: 0.03em; transition: all 0.12s; line-height: 1.4;
-  backdrop-filter: blur(8px);
-}
-.clip-btn-delete { color: var(--red); background: rgba(0,0,0,0.6); border: 1px solid var(--red); }
-.clip-btn-delete:hover { background: var(--red); color: white; }
-.clip-btn-edit { color: var(--accent); background: rgba(0,0,0,0.6); border: 1px solid var(--accent); }
-.clip-btn-edit:hover { background: var(--accent); color: white; }
-
-.clip-card {
-  display: block; background: var(--bg-glass);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--border); border-radius: 18px;
-  overflow: hidden; text-decoration: none; color: inherit;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  position: relative;
-}
-.clip-card::after {
-  content: ''; position: absolute; inset: 0; border-radius: 18px;
-  background: linear-gradient(135deg, rgba(192,132,252,0.08) 0%, transparent 50%, rgba(123,164,247,0.08) 100%);
-  opacity: 0; transition: opacity 0.25s;
-  pointer-events: none;
-}
-.clip-card:hover {
-  border-color: var(--border-hover);
-  transform: translateY(-4px);
-  box-shadow: 0 22px 60px rgba(0,0,0,0.35), 0 0 0 1px var(--border-accent);
-}
-.clip-card:hover::after { opacity: 1; }
-.clip-card:hover .clip-thumb-wrap img { transform: scale(1.04); }
-
-.clip-thumb-wrap { position: relative; width: 100%; aspect-ratio: 16/9; background: rgba(0,0,0,0.3); overflow: hidden; }
-.clip-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.2s, transform 0.4s ease; }
-.clip-thumb-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: none; z-index: 2; }
-.clip-thumb-wrap.previewing video { display: block; }
-.clip-thumb-wrap.previewing img { opacity: 0; }
-.clip-thumb-wrap.previewing .clip-play-indicator { display: none; }
-
-.clip-play-indicator {
-  position: absolute; bottom: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%;
-  background: rgba(0,0,0,0.5); backdrop-filter: blur(8px);
-  display: flex; align-items: center; justify-content: center;
-  border: 1px solid rgba(255,255,255,0.15); z-index: 3;
-}
-.clip-play-indicator svg { width: 10px; height: 10px; color: white; margin-left: 1px; }
-
-.clip-copy-btn {
-  position: absolute; bottom: 8px; left: 8px; z-index: 4;
-  width: 28px; height: 28px; border-radius: 50%;
-  background: rgba(0,0,0,0.5); backdrop-filter: blur(8px);
-  border: 1px solid rgba(255,255,255,0.15);
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; opacity: 0; transition: all 0.15s;
-}
-.clip-copy-btn svg { width: 12px; height: 12px; color: white; }
-.clip-thumb-wrap:hover .clip-copy-btn { opacity: 1; }
-.clip-copy-btn:hover { background: var(--accent); border-color: var(--accent); }
-.clip-copy-btn.copied { background: var(--green); border-color: var(--green); }
-
-.clip-thumb-fallback { width: 100%; aspect-ratio: 16/9; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; }
-.clip-thumb-fallback svg { width: 26px; height: 26px; color: var(--text-4); opacity: 0.4; }
-
-.clip-body { padding: 0.95rem 1.1rem 1.05rem; position: relative; z-index: 2; }
-.clip-title { font-weight: 600; font-size: 0.95rem; color: var(--text); margin-bottom: 0.5rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: -0.01em; }
-.clip-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.55rem; }
-.clip-tag {
-  font-size: 0.65rem; font-weight: 500; color: var(--accent);
-  background: var(--accent-soft); padding: 0.18rem 0.55rem;
-  border-radius: 100px; border: 1px solid var(--border);
-}
-.clip-date { font-size: 0.68rem; color: var(--text-3); font-weight: 400; }
-.clip-path { font-size: 0.68rem; color: var(--text-3); margin-top: 0.15rem; font-weight: 400; opacity: 0.85; }
-
-/* ═══════════════════════════════════════
-   ADMIN PANEL (glass)
-   ═══════════════════════════════════════ */
-.admin-panel {
-  display: none; background: var(--bg-glass); backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--border); border-radius: 16px;
-  padding: 1.4rem; margin-bottom: 1.5rem;
-  animation: panelIn 0.25s ease;
-}
-.admin-panel.open { display: block; }
-@keyframes panelIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
-
-.admin-heading { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 1rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; margin-bottom: 0.65rem; }
-.form-grid.full { grid-template-columns: 1fr; }
-.field label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.55rem; font-weight: 600; color: var(--text-3); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem; }
-.field input, .field textarea {
-  width: 100%; padding: 0.5rem 0.7rem; background: var(--bg-input);
-  border: 1px solid var(--border); border-radius: 8px; color: var(--text);
-  font-family: 'Sora', sans-serif; font-size: 0.8rem; outline: none;
-  backdrop-filter: blur(6px); transition: border-color 0.12s;
-}
-.field input:focus, .field textarea:focus { border-color: var(--accent); }
-.field input::placeholder, .field textarea::placeholder { color: var(--text-4); font-weight: 300; }
-
-.form-actions { display: flex; gap: 0.45rem; margin-top: 0.7rem; flex-wrap: wrap; }
-.btn-primary {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.04em; color: white; background: var(--accent); border: none;
-  padding: 0.5rem 1.2rem; border-radius: 8px; cursor: pointer; transition: all 0.12s;
-}
-.btn-primary:hover { filter: brightness(1.12); box-shadow: 0 4px 20px var(--accent-glow); }
-.btn-ghost {
-  font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 500;
-  color: var(--text-3); background: var(--bg-glass); border: 1px solid var(--border);
-  padding: 0.45rem 0.9rem; border-radius: 8px; cursor: pointer; transition: all 0.12s;
-  backdrop-filter: blur(6px);
-}
-.btn-ghost:hover { color: var(--text-2); border-color: var(--border-hover); }
-
-/* ═══════════════════════════════════════
-   MODAL (glass)
-   ═══════════════════════════════════════ */
-.modal-overlay { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.6); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; animation: fadeIn 0.2s ease; }
-@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-.modal-box { background: var(--bg-glass-solid); backdrop-filter: blur(30px) saturate(1.3); border: 1px solid var(--border-hover); border-radius: 18px; padding: 1.6rem; width: 90%; max-width: 540px; max-height: 90vh; overflow-y: auto; animation: modalIn 0.25s ease; box-shadow: 0 32px 80px rgba(0,0,0,0.5); }
-@keyframes modalIn { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.modal-title { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 1.1rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); }
-.modal-actions { display: flex; gap: 0.45rem; margin-top: 1rem; justify-content: flex-end; }
-.btn-cancel { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 500; color: var(--text-3); background: transparent; border: 1px solid var(--border); padding: 0.45rem 0.9rem; border-radius: 8px; cursor: pointer; transition: all 0.12s; }
-.btn-cancel:hover { color: var(--text-2); border-color: var(--border-hover); }
-
-/* ═══════════════════════════════════════
-   TAG BAR
-   ═══════════════════════════════════════ */
-.tag-bar { display: flex; flex-wrap: wrap; gap: 0.35rem; padding: 0.3rem 0 1.2rem; align-items: center; }
-.tag-bar-label {
-  font-size: 0.72rem; font-weight: 500; color: var(--text-3);
-  margin-right: 0.4rem;
-}
-.tag-bar-pill {
-  font-size: 0.7rem; font-weight: 500;
-  color: var(--text-2); background: var(--bg-glass); backdrop-filter: blur(8px);
-  border: 1px solid var(--border); padding: 0.32rem 0.75rem; border-radius: 100px;
-  cursor: pointer; transition: all 0.15s; user-select: none;
-}
-.tag-bar-pill:hover { color: var(--accent); border-color: var(--border-accent); background: var(--accent-soft); transform: translateY(-1px); }
-.tag-bar-pill.active { color: white; background: linear-gradient(120deg, var(--accent), var(--accent-2)); border-color: transparent; }
-.tag-bar-clear { font-size: 0.7rem; font-weight: 500; color: var(--text-4); background: none; border: none; cursor: pointer; padding: 0.3rem 0.6rem; transition: color 0.12s; }
-.tag-bar-clear:hover { color: var(--red); }
-
-.last-updated { font-size: 0.7rem; color: var(--text-3); padding-left: 2px; margin-bottom: 1rem; font-weight: 400; }
-
-/* ═══════════════════════════════════════
-   MISC
-   ═══════════════════════════════════════ */
-.empty { text-align: center; padding: 5rem 2rem; }
-.empty svg { width: 36px; height: 36px; color: var(--text-4); opacity: 0.35; margin-bottom: 0.8rem; }
-.empty-title { font-weight: 600; font-size: 0.95rem; color: var(--text-2); margin-bottom: 0.3rem; }
-.empty-sub { font-size: 0.82rem; color: var(--text-3); font-weight: 300; }
-
-.toast {
-  position: fixed; bottom: 1.5rem; right: 1.5rem;
-  background: var(--bg-glass-solid); backdrop-filter: blur(16px);
-  border: 1px solid var(--border-hover); color: var(--text-2);
-  padding: 0.6rem 1rem; border-radius: 10px;
-  font-size: 0.78rem; font-weight: 500; z-index: 999;
-  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
-  animation: toastIn 0.25s ease, toastOut 0.25s ease 2.5s forwards;
-}
-.toast.success { border-color: var(--green); color: var(--green); }
-.toast.error { border-color: var(--red); color: var(--red); }
-@keyframes toastIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
-@keyframes toastOut { from { opacity:1; } to { opacity:0; pointer-events:none; } }
-
-.folder, .clip-wrapper { animation: itemIn 0.35s ease both; }
-@keyframes itemIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
-
-/* Back to top */
-.back-top {
-  position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 90;
-  width: 36px; height: 36px; border-radius: 50%;
-  background: var(--bg-glass); backdrop-filter: blur(12px);
-  border: 1px solid var(--border); color: var(--text-3);
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; opacity: 0; pointer-events: none;
-  transition: all 0.2s ease;
-}
-.back-top svg { width: 16px; height: 16px; }
-.back-top.visible { opacity: 1; pointer-events: auto; }
-.back-top:hover { color: var(--accent); border-color: var(--border-accent); transform: translateY(-2px); }
-
-/* ═══════════════════════════════════════
-   RESPONSIVE
-   ═══════════════════════════════════════ */
-@media (max-width: 768px) {
-  .header { padding: 0 1rem; }
-  .content { padding: 1rem 1rem 4rem; }
-  .folder-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.7rem; }
-  .clip-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0.7rem; }
-  .form-grid { grid-template-columns: 1fr; }
-  .logo-sub, .btn-coffee, .stat-pill { display: none; }
-  .folder-preview { height: 110px; }
-  .modal-box { width: 95%; padding: 1.2rem; }
-  .hdr-btn-ghost span { display: none; }
-  .hero { padding: 1.8rem 0 1.5rem; }
-  .hero-title { letter-spacing: -0.03em; }
-  .hero-tagline { font-size: 0.9rem; }
-  .section-label { font-size: 1.1rem; }
-}
-</style>
+<meta name="description" content="Flow Archives: an anime clip library for editors. Browse sakuga by move, series or animator, and study it frame by frame.">
+<meta property="og:title" content="Clip Vault by Flow Archives">
+<meta property="og:description" content="Anime clips for editors. Browse by move, series or animator, and study them frame by frame.">
+<meta property="og:image" content="https://neverhoped.github.io/Sakugabooru-Clip-Vault/images/wall-small.webp">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('cv_theme')||'dark'}catch{}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<svg style="display:none">
-  <symbol id="ico-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
-  <symbol id="ico-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
-  <symbol id="ico-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></symbol>
-  <symbol id="ico-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></symbol>
-  <symbol id="ico-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
-  <symbol id="ico-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></symbol>
-  <symbol id="ico-empty" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></symbol>
-  <symbol id="ico-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></symbol>
-  <symbol id="ico-discord" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.947 2.418-2.157 2.418z"/></symbol>
-  <symbol id="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
-  <symbol id="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
-  <symbol id="ico-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
-  <symbol id="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
-  <symbol id="ico-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></symbol>
+<svg hidden>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3v18l15-9z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24" fill="currentColor"><path d="M18 4v16L7 12zM4 4h2.5v16H4z"/></symbol>
+  <symbol id="i-fwd" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4v16l11-8zM17.5 4H20v16h-2.500z"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4-8 8 8 8"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.947 2.418-2.157 2.418z"/></symbol>
 </svg>
 
-<div class="mesh-bg"></div>
-<canvas id="bgCanvas"></canvas>
-
-<header class="header">
-  <div class="header-bar">
-    <div class="logo">
-      <span class="logo-mark">Clip<span>Vault</span></span>
-      <div class="logo-divider"></div>
-      <span class="logo-sub">Flow Archives</span>
-    </div>
-    <div class="header-actions">
-      <span class="stat-pill" id="stats"></span>
-      <a href="https://buymeacoffee.com/xayvis" target="_blank" rel="noopener" class="hdr-btn hdr-btn-accent btn-coffee"><span>Support</span></a>
-      <a href="https://discord.gg/6qNtYym7dD" target="_blank" rel="noopener" class="hdr-btn hdr-btn-icon btn-discord" title="Discord"><svg><use href="#ico-discord"/></svg></a>
-      <button class="hdr-btn hdr-btn-icon" id="themeToggle" onclick="toggleTheme()" title="Toggle theme"><svg><use href="#ico-sun"/></svg></button>
-      <button class="hdr-btn hdr-btn-ghost" id="manageBtn" onclick="toggleAdmin()"><span>Manage</span></button>
-    </div>
+<header id="top">
+  <a class="logo" href="#/">Clip Vault</a>
+  <nav aria-label="Main">
+    <a href="#/clips">Clips</a><a href="#/series">Series</a><a href="#/animators">Animators</a><a href="#/saved">Saved <span id="savedCount"></span></a>
+  </nav>
+  <label class="find"><svg><use href="#i-search"/></svg><span class="sr">Search clips</span><input type="search" id="search" placeholder="Search" autocomplete="off"></label>
+  <div class="acts">
+    <button class="ico" data-do="random" title="Random clip" aria-label="Random clip"><svg><use href="#i-dice"/></svg></button>
+    <button class="ico" data-do="theme" title="Light or dark" aria-label="Switch light or dark"><svg><use href="#i-theme"/></svg></button>
+    <a class="ico" href="https://discord.gg/6qNtYym7dD" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg><use href="#i-discord"/></svg></a>
+    <button class="txt" data-do="manage" id="manageBtn">Manage</button>
   </div>
-  <div class="search-row">
-    <div class="search-field">
-      <svg><use href="#ico-search"/></svg>
-      <input type="text" id="search" placeholder="Search clips..." oninput="handleSearch(this.value)">
-    </div>
-    <button class="hdr-btn hdr-btn-ghost" onclick="randomClip()">Random</button>
-  </div>
-  <div class="breadcrumb-row" id="breadcrumb"></div>
 </header>
 
-<main class="content">
-  <div class="admin-panel" id="adminPanel">
-    <div style="display:flex;align-items:center;justify-content:space-between">
-      <div class="admin-heading" style="margin:0;padding:0;border:0">Add Clip</div>
-      <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:0.55rem;font-weight:500;color:var(--text-3)">
-        Quick Mode <input type="checkbox" id="quickMode" style="accent-color:var(--accent);cursor:pointer">
-      </label>
+<main>
+  <section id="hero">
+    <canvas id="wall" aria-hidden="true"></canvas>
+    <div class="herotext">
+      <h1>Flow Archives</h1>
+      <p id="heroLine">Anime clips for editors, ready to study frame by frame.</p>
+      <div class="row"><button class="big" data-do="reel"><svg><use href="#i-play"/></svg>Play the reel</button><a class="big line" href="#/clips">Browse clips</a></div>
     </div>
-    <div id="quickModeHint" style="display:none;font-family:'JetBrains Mono',monospace;font-size:0.55rem;color:var(--accent);margin:0.5rem 0 0.2rem">Keeps Anime, Scene, Character & Tags after adding.</div>
-    <div style="height:0.6rem"></div>
-    <div class="form-grid">
-      <div class="field"><label>Anime</label><input id="inp-anime" placeholder="Attack on Titan"></div>
-      <div class="field"><label>Scene Type</label><input id="inp-scene" placeholder="Action, Sad, Funny"></div>
-    </div>
-    <div class="form-grid">
-      <div class="field"><label>Character</label><input id="inp-character" placeholder="Eren"></div>
-      <div class="field"><label>Clip Name</label><input id="inp-name" placeholder="Eren punches titan"></div>
-    </div>
-    <div class="form-grid">
-      <div class="field"><label>Thumbnail URL</label><input id="inp-thumb" placeholder="https://i.imgur.com/..."></div>
-      <div class="field"><label>Clip / Discord Link</label><input id="inp-link" placeholder="https://..."></div>
-    </div>
-    <div class="form-grid full">
-      <div class="field"><label>Tags</label><input id="inp-tags" placeholder="punch, rage, epic (comma-separated)"></div>
-    </div>
-    <div class="form-actions">
-      <button class="btn-primary" onclick="addClip()">ADD CLIP</button>
-      <button class="btn-ghost" onclick="toggleBulkPaste()">BULK PASTE</button>
-      <button class="btn-ghost" onclick="exportData()">EXPORT</button>
-      <button class="btn-ghost" onclick="importData()">IMPORT</button>
-    </div>
-    <div id="bulkPasteArea" style="display:none;margin-top:0.8rem">
-      <div class="field">
-        <label>Paste JSON array</label>
-        <textarea id="bulkJson" style="width:100%;min-height:100px;padding:0.5rem 0.7rem;background:var(--bg-input);border:1px solid var(--border);border-radius:8px;color:var(--text);font-family:'JetBrains Mono',monospace;font-size:0.7rem;outline:none;resize:vertical;backdrop-filter:blur(6px)" placeholder='[{"anime":"...","sceneType":"...","character":"...","name":"...","discordLink":"...","tags":[]}]'></textarea>
-      </div>
-      <div style="display:flex;gap:0.4rem;margin-top:0.4rem">
-        <button class="btn-primary" onclick="bulkAdd()">ADD ALL</button>
-        <button class="btn-cancel" onclick="toggleBulkPaste()">CANCEL</button>
-      </div>
-    </div>
-  </div>
-  <div id="main"></div>
+    <div id="tip" aria-hidden="true"></div>
+  </section>
+
+  <section id="moves" aria-label="Browse by move"></section>
+
+  <section id="clips">
+    <div class="head"><div><h2 id="listTitle">All clips</h2><p id="listInfo" aria-live="polite"></p></div>
+      <label class="sort" for="sort">Order <select id="sort"><option value="mix">Shuffled</option><option value="new">Newest</option><option value="az">Series A–Z</option></select></label></div>
+    <div id="chips" class="chips"></div>
+    <div id="grid"></div>
+    <div id="more"></div>
+  </section>
+
+  <section id="series"><h2>Series</h2><div class="index" id="seriesList"></div></section>
+  <section id="animators"><h2>Animators</h2><div class="index small" id="animatorList"></div></section>
 </main>
 
-<div id="editModal"></div>
-<input type="file" id="importFile" accept=".json" style="display:none" onchange="handleImport(event)">
+<footer>
+  <p class="end">Got a clip that belongs here?</p>
+  <div class="row"><a class="big" href="https://discord.gg/6qNtYym7dD" target="_blank" rel="noopener"><svg><use href="#i-discord"/></svg>Send it on Discord</a><a class="big line" href="https://buymeacoffee.com/xayvis" target="_blank" rel="noopener">Support the archive</a></div>
+  <p>Built by xay.vis. Clips are hosted on <a href="https://www.sakugabooru.com" target="_blank" rel="noopener">Sakugabooru</a>, and belong to their studios and animators.</p>
+</footer>
 
-<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <svg><use href="#ico-up"/></svg>
-</button>
+<div id="float" aria-hidden="true"></div>
 
-<script>
-// ═══════════════════════════════════════
-// DATA
-// ═══════════════════════════════════════
-const SAMPLE_DATA = [{ id:'c1', anime:'Attack on Titan', sceneType:'Action', character:'Eren', name:'Eren punches titan', thumbnail:'', discordLink:'#', tags:['punch','rage'], addedAt:'2026-03-20' }];
-
-let clips = [], path = [], adminOpen = false, searchQ = '', activeTag = '';
-
-async function loadSharedData() {
-  try {
-    const res = await fetch('./data.json?v=' + Date.now(), { cache: 'no-store' });
-    if (!res.ok) throw 0;
-    const data = await res.json();
-    if (!Array.isArray(data)) throw 0;
-    clips = data;
-  } catch { clips = [...SAMPLE_DATA]; }
-  render();
-}
-
-function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
-function groupBy(arr, key) { const m = {}; arr.forEach(c => { const k = c[key]||'Unknown'; m[k]=(m[k]||0)+1; }); return Object.entries(m).sort((a,b)=>a[0].localeCompare(b[0])); }
-function getPreviewThumbs(f, n) { return f.map(c=>c.thumbnail).filter(t=>t&&t.startsWith('http')).slice(0,n); }
-
-const icons = { folder:'<svg><use href="#ico-folder"/></svg>', film:'<svg><use href="#ico-film"/></svg>', user:'<svg><use href="#ico-user"/></svg>', tag:'<svg><use href="#ico-tag"/></svg>', play:'<svg><use href="#ico-play"/></svg>', empty:'<svg><use href="#ico-empty"/></svg>' };
-function folderIcon(d) { return d===0?icons.film:d===1?icons.tag:icons.user; }
-
-function updateStats() {
-  const ac = new Set(clips.map(c=>c.anime)).size;
-  document.getElementById('stats').innerHTML = `<strong>${clips.length}</strong> clips &middot; <strong>${ac}</strong> series`;
-}
-
-function heroHtml() {
-  const ac = new Set(clips.map(c=>c.anime)).size;
-  const charCount = new Set(clips.map(c=>c.character)).size;
-  const tagSet = new Set();
-  clips.forEach(c => { if (Array.isArray(c.tags)) c.tags.forEach(t => t && tagSet.add(t.trim())); });
-  return `<div class="hero">
-    <div class="hero-eyebrow">A curated anime clip archive</div>
-    <h1 class="hero-title">Flow Archives</h1>
-    <p class="hero-tagline">Browse scenes by series, mood, or character.</p>
-    <div class="hero-meta">
-      <span class="hero-chip"><span class="dot"></span><strong>${clips.length}</strong> clips archived</span>
-      <span class="hero-chip"><strong>${ac}</strong> series</span>
-      <span class="hero-chip"><strong>${charCount}</strong> characters</span>
-      <span class="hero-chip"><strong>${tagSet.size}</strong> tags</span>
+<dialog id="player" aria-label="Clip player">
+  <div class="glow" id="glow"></div>
+  <div class="phead">
+    <div><h2 id="pTitle"></h2><p id="pBy"></p></div>
+    <button class="ico" data-do="close" aria-label="Close player"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="screen" id="screen" tabindex="-1" autofocus>
+    <img id="still" alt="">
+    <video id="video" muted playsinline></video>
+    <canvas id="trail"></canvas>
+    <div id="fail" hidden></div>
+    <button class="side l" data-do="prev" aria-label="Previous clip"><svg><use href="#i-prev"/></svg></button>
+    <button class="side r" data-do="next" aria-label="Next clip"><svg><use href="#i-next"/></svg></button>
+  </div>
+  <div class="deck" id="deck">
+    <div class="scrub"><i id="range"></i><input type="range" id="seek" min="0" max="1" step="any" value="0" aria-label="Position"></div>
+    <div class="ctl">
+      <div class="set"><button data-do="stepback" aria-label="Back one frame"><svg><use href="#i-back"/></svg></button><button data-do="toggle" id="playBtn" aria-label="Play or pause"><svg><use href="#i-pause"/></svg></button><button data-do="step" aria-label="Forward one frame"><svg><use href="#i-fwd"/></svg></button></div>
+      <output id="time" title="Seconds + frames, at 24 frames a second">0+00</output>
+      <div class="set" role="group" aria-label="Speed"><button data-speed=".25">¼×</button><button data-speed=".5">½×</button><button data-speed="1" aria-pressed="true">1×</button></div>
+      <div class="set" role="group" aria-label="Look"><button data-do="trails" aria-pressed="false" title="Leave the last drawings on screen">Trails</button><button data-do="ink" aria-pressed="false" title="See the clip as an impact frame">Ink</button></div>
+      <div class="set" role="group" aria-label="Loop"><button data-do="in" title="Loop from here">In</button><button data-do="out" title="Loop to here">Out</button><button data-do="reelmode" id="reelBtn" aria-pressed="false" title="Go to the next clip at the end">Reel</button></div>
     </div>
-  </div>`;
-}
+  </div>
+  <div class="pfoot"><div class="chips" id="pTags"></div>
+    <div class="row"><button class="txt" data-do="save" id="saveBtn">Save</button><button class="txt" data-do="copy">Copy clip link</button><button class="txt" data-do="share">Copy page link</button><a class="txt" id="srcLink" target="_blank" rel="noopener">Open source</a><button class="txt adm" data-do="edit">Edit</button><button class="txt adm" data-do="delete">Delete</button></div></div>
+  <div id="strip"></div>
+  <p class="keys"><kbd>Space</kbd> play <kbd>←</kbd> <kbd>→</kbd> one frame <kbd>↑</kbd> <kbd>↓</kbd> other clip <kbd>T</kbd> trails <kbd>K</kbd> ink <kbd>I</kbd> <kbd>O</kbd> loop part <kbd>S</kbd> save</p>
+</dialog>
 
-function updateBreadcrumb() {
-  const el = document.getElementById('breadcrumb');
-  if (path.length === 0 && !searchQ && !activeTag) { el.innerHTML = ''; el.style.display = 'none'; return; }
-  el.style.display = 'flex';
-  let h = `<span class="bc-item" onclick="nav(0)">Home</span>`;
-  path.forEach((p,i)=>{ h+=`<span class="bc-sep">›</span><span class="bc-item ${i===path.length-1?'current':''}" onclick="nav(${i+1})">${esc(p)}</span>`; });
-  el.innerHTML = h;
-}
+<dialog id="manage" class="sheet" aria-labelledby="mTitle">
+  <div class="phead"><h2 id="mTitle">Manage clips</h2><button class="ico" data-do="closemanage" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <p>Changes stay in this tab until you export <b>data.json</b> and upload it to the repository.</p>
+  <form id="addForm"><div class="fields">
+        <label for="inp-anime">Anime *<input id="inp-anime" name="anime" placeholder="Attack on Titan"></label>
+        <label for="inp-sceneType">Scene type *<input id="inp-sceneType" name="sceneType" placeholder="Action"></label>
+        <label for="inp-character">Character *<input id="inp-character" name="character" placeholder="Eren"></label>
+        <label for="inp-name">Clip name *<input id="inp-name" name="name" placeholder="Eren punches titan"></label>
+        <label for="inp-discordLink">Clip link *<input id="inp-discordLink" name="discordLink" placeholder="https://www.sakugabooru.com/data/….mp4"></label>
+        <label for="inp-thumbnail">Thumbnail link<input id="inp-thumbnail" name="thumbnail" placeholder="https://…"></label>
+        <label for="inp-tags">Tags, separated by commas<input id="inp-tags" name="tags" placeholder="Punch, Impact frames"></label>
+    </div>
+    <label class="check" for="quickMode"><input type="checkbox" id="quickMode"> Keep anime, scene, character and tags for the next clip</label>
+    <div class="row"><button class="big">Add clip</button></div>
+  </form>
+  <details><summary>Paste many clips</summary><label for="bulkJson">JSON array<textarea id="bulkJson" rows="5" placeholder='[{"anime":"…","sceneType":"…","character":"…","name":"…","discordLink":"…","tags":[]}]'></textarea></label><button class="txt" data-do="bulk">Add all</button></details>
+  <div class="row"><button class="txt" data-do="export">Export data.json</button><button class="txt" data-do="import">Import</button><button class="txt" data-do="editmode" id="editMode" aria-pressed="false">Show edit buttons on clips</button></div>
+  <input type="file" id="importFile" accept=".json" hidden>
+</dialog>
 
-function transitionTo(fn) { const m=document.getElementById('main'); m.classList.add('transitioning'); setTimeout(()=>{fn();m.classList.remove('transitioning');},180); }
-function nav(d) { path=path.slice(0,d); searchQ=''; activeTag=''; document.getElementById('search').value=''; transitionTo(render); }
-function openDir(n) { path.push(n); transitionTo(render); }
+<dialog id="edit" class="sheet" aria-labelledby="eTitle">
+  <div class="phead"><h2 id="eTitle">Edit clip</h2><button class="ico" data-do="closeedit" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <form id="editForm"><div class="fields">
+        <label for="edit-anime">Anime *<input id="edit-anime" name="anime" placeholder="Attack on Titan"></label>
+        <label for="edit-sceneType">Scene type *<input id="edit-sceneType" name="sceneType" placeholder="Action"></label>
+        <label for="edit-character">Character *<input id="edit-character" name="character" placeholder="Eren"></label>
+        <label for="edit-name">Clip name *<input id="edit-name" name="name" placeholder="Eren punches titan"></label>
+        <label for="edit-discordLink">Clip link *<input id="edit-discordLink" name="discordLink" placeholder="https://www.sakugabooru.com/data/….mp4"></label>
+        <label for="edit-thumbnail">Thumbnail link<input id="edit-thumbnail" name="thumbnail" placeholder="https://…"></label>
+        <label for="edit-tags">Tags, separated by commas<input id="edit-tags" name="tags" placeholder="Punch, Impact frames"></label>
+    </div><div class="row"><button class="big">Save changes</button></div></form>
+</dialog>
 
-// ═══════════════════════════════════════
-// RENDER
-// ═══════════════════════════════════════
-function render() {
-  updateStats(); updateBreadcrumb();
-  const main = document.getElementById('main'), d = path.length;
-  if (searchQ) { renderSearch(main); return; }
-  if (activeTag) {
-    const r = clips.filter(c => Array.isArray(c.tags) && c.tags.some(t=>t.toLowerCase()===activeTag.toLowerCase()));
-    main.innerHTML = tagBarHtml() + sectionLabel(`Tagged "${activeTag}"`, r.length) + (r.length ? `<div class="clip-grid">${r.map(c=>clipCardHtml(c,true)).join('')}</div>` : emptyHtml('No clips','Try another tag.'));
-    applyStagger(); document.body.classList.toggle('admin-active',adminOpen); return;
-  }
-  if (d===0) { const it=groupBy(clips,'anime'); if(!it.length){main.innerHTML=emptyHtml('No clips yet','Open Manage to add your first clip.');return;} main.innerHTML=heroHtml()+tagBarHtml()+sectionLabel('Browse by series',it.length)+folderGridHtml(it,0,()=>true); }
-  else if (d===1) { const it=groupBy(clips.filter(c=>c.anime===path[0]),'sceneType'); main.innerHTML=sectionLabel('Scene types',it.length)+folderGridHtml(it,1,c=>c.anime===path[0]); }
-  else if (d===2) { const it=groupBy(clips.filter(c=>c.anime===path[0]&&c.sceneType===path[1]),'character'); main.innerHTML=sectionLabel('Characters',it.length)+folderGridHtml(it,2,c=>c.anime===path[0]&&c.sceneType===path[1]); }
-  else if (d===3) { const l=clips.filter(c=>c.anime===path[0]&&c.sceneType===path[1]&&c.character===path[2]); main.innerHTML=sectionLabel('Clips',l.length)+clipGridHtml(l); }
-  applyStagger(); document.body.classList.toggle('admin-active',adminOpen);
-}
-
-function lastUpdatedHtml() { if(!clips.length)return''; const d=clips.map(c=>c.addedAt).filter(Boolean).sort(); const l=d[d.length-1]; return l?`<div class="last-updated">Last updated: ${esc(l)}</div>`:''; }
-
-function tagBarHtml() {
-  const m={}; clips.forEach(c=>{if(Array.isArray(c.tags))c.tags.forEach(t=>{const k=t.trim();if(k)m[k]=(m[k]||0)+1;});}); const s=Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,20); if(!s.length)return'';
-  let h='<div class="tag-bar"><span class="tag-bar-label">Popular tags</span>'; s.forEach(([t])=>{const a=activeTag&&activeTag.toLowerCase()===t.toLowerCase(); h+=`<span class="tag-bar-pill${a?' active':''}" onclick="toggleTag('${t.replace(/'/g,"\\'")}')">${esc(t)}</span>`;}); if(activeTag)h+=`<button class="tag-bar-clear" onclick="clearTag()">clear</button>`; return h+'</div>';
-}
-
-function toggleTag(t) { activeTag=(activeTag&&activeTag.toLowerCase()===t.toLowerCase())?'':t; path=[]; searchQ=''; document.getElementById('search').value=''; transitionTo(render); }
-function clearTag() { activeTag=''; transitionTo(render); }
-function sectionLabel(l,c) { return `<div class="section-label">${l}<span class="section-count">${c}</span></div>`; }
-
-function folderGridHtml(items, depth, pf) {
-  const key = depth===0?'anime':depth===1?'sceneType':'character';
-  return `<div class="folder-grid">${items.map(([name,count])=>{
-    const fc=clips.filter(c=>pf(c)&&c[key]===name), th=getPreviewThumbs(fc,3);
-    const prev=th.length?th.map(t=>`<img src="${esc(t)}" alt="" onerror="this.style.display='none'">`).join(''):`<div class="folder-preview-empty">${icons.film}</div>`;
-    return `<div class="folder" onclick="openDir('${String(name).replace(/'/g,"\\'")}')"><div class="folder-preview">${prev}</div><div class="folder-info"><div class="folder-info-left"><div class="folder-name">${esc(name)}</div><div class="folder-count">${count} clip${count!==1?'s':''}</div></div><div class="folder-icon">${folderIcon(depth)}</div></div></div>`;
-  }).join('')}</div>`;
-}
-
-function clipGridHtml(l) { return `<div class="clip-grid">${l.map(c=>clipCardHtml(c)).join('')}</div>`; }
-
-function isVideoUrl(u) { return u && (/\.(mp4|webm|mov)(\?|$)/i.test(u) || u.includes('sakugabooru.com/data/')); }
-
-function clipCardHtml(c, showPath) {
-  const tags=Array.isArray(c.tags)?c.tags:[], link=c.discordLink||'#', hv=isVideoUrl(link);
-  return `<div class="clip-wrapper"><div class="clip-action-btns"><button class="clip-btn clip-btn-edit" onclick="event.stopPropagation();openEditModal('${c.id}')">EDIT</button><button class="clip-btn clip-btn-delete" onclick="event.stopPropagation();deleteClip('${c.id}')">DEL</button></div><a class="clip-card" href="${esc(link)}" target="_blank" rel="noopener"><div class="clip-thumb-wrap" ${hv?`onmouseenter="previewIn(this,'${esc(link)}')" onmouseleave="previewOut(this)"`:''}>
-  ${c.thumbnail?`<img src="${esc(c.thumbnail)}" alt="${esc(c.name)}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="clip-thumb-fallback" style="display:none;position:absolute;inset:0">${icons.film}</div>`:`<div class="clip-thumb-fallback">${icons.film}</div>`}
-  ${hv?'<video muted loop playsinline preload="none"></video>':''}
-  <div class="clip-play-indicator">${icons.play}</div>
-  <button class="clip-copy-btn" onclick="event.preventDefault();event.stopPropagation();copyUrl(this,'${esc(link)}')" title="Copy URL"><svg><use href="#ico-copy"/></svg></button>
-  </div><div class="clip-body"><div class="clip-title">${esc(c.name||'')}</div><div class="clip-tags">${tags.map(t=>`<span class="clip-tag">${esc(t)}</span>`).join('')}</div>${showPath?`<div class="clip-path">${esc(c.anime||'')} / ${esc(c.sceneType||'')} / ${esc(c.character||'')}</div>`:''}<div class="clip-date">${esc(c.addedAt||'')}</div></div></a></div>`;
-}
-
-function renderSearch(main) {
-  const q=searchQ.toLowerCase(), words=q.split(' ').filter(w=>w), r=clips.filter(c=>{
-    const name=(c.name||'').toLowerCase(), anime=(c.anime||'').toLowerCase(), character=(c.character||'').toLowerCase(), sceneType=(c.sceneType||'').toLowerCase(), tags=Array.isArray(c.tags)?c.tags.map(t=>(t||'').toLowerCase()):'';
-    return words.every(word=>name.includes(word)||anime.includes(word)||character.includes(word)||sceneType.includes(word)||(Array.isArray(tags)&&tags.some(t=>t.includes(word))));
-  });
-  if(!r.length){main.innerHTML=emptyHtml('No matches',`Nothing for "${esc(searchQ)}".`);return;}
-  main.innerHTML=sectionLabel(`Results for "${esc(searchQ)}"`,r.length)+`<div class="clip-grid">${r.map(c=>clipCardHtml(c,true)).join('')}</div>`; applyStagger();
-}
-
-function emptyHtml(t,s) { return `<div class="empty">${icons.empty}<div class="empty-title">${t}</div><div class="empty-sub">${s}</div></div>`; }
-function applyStagger() { document.querySelectorAll('.folder,.clip-wrapper').forEach((el,i)=>{el.style.animationDelay=(i*0.04)+'s';}); }
-
-// ═══════════════════════════════════════
-// ADMIN
-// ═══════════════════════════════════════
-function toggleAdmin() { adminOpen=!adminOpen; document.getElementById('adminPanel').classList.toggle('open',adminOpen); document.getElementById('manageBtn').classList.toggle('active',adminOpen); document.body.classList.toggle('admin-active',adminOpen); }
-
-document.getElementById('quickMode').addEventListener('change', function() { document.getElementById('quickModeHint').style.display=this.checked?'block':'none'; });
-
-function addClip() {
-  const a=document.getElementById('inp-anime').value.trim(),s=document.getElementById('inp-scene').value.trim(),ch=document.getElementById('inp-character').value.trim(),n=document.getElementById('inp-name').value.trim(),th=document.getElementById('inp-thumb').value.trim(),l=document.getElementById('inp-link').value.trim(),tg=document.getElementById('inp-tags').value.trim();
-  if(!a||!s||!ch||!n||!l){toast('Fill required fields','error');return;}
-  clips.push({id:'c_'+Date.now()+'_'+Math.random().toString(36).slice(2,6),anime:a,sceneType:s,character:ch,name:n,thumbnail:th,discordLink:l,tags:tg?tg.split(',').map(t=>t.trim()).filter(Boolean):[],addedAt:new Date().toISOString().split('T')[0]});
-  const q=document.getElementById('quickMode').checked;
-  if(q){['inp-name','inp-thumb','inp-link'].forEach(id=>document.getElementById(id).value='');document.getElementById('inp-name').focus();}
-  else{['inp-anime','inp-scene','inp-character','inp-name','inp-thumb','inp-link','inp-tags'].forEach(id=>document.getElementById(id).value='');}
-  toast('Clip added — export to save','success'); render();
-}
-
-function toggleBulkPaste(){const el=document.getElementById('bulkPasteArea');el.style.display=el.style.display==='none'?'block':'none';}
-
-function bulkAdd(){
-  const raw=document.getElementById('bulkJson').value.trim();if(!raw){toast('Paste JSON first','error');return;}
-  try{const arr=JSON.parse(raw);if(!Array.isArray(arr)){toast('Must be array','error');return;}let n=0;arr.forEach(c=>{if(!c.name&&!c.discordLink)return;clips.push({id:'c_'+Date.now()+'_'+Math.random().toString(36).slice(2,6),anime:c.anime||'Unknown',sceneType:c.sceneType||'Unknown',character:c.character||'Unknown',name:c.name||'Untitled',thumbnail:c.thumbnail||'',discordLink:c.discordLink||'',tags:Array.isArray(c.tags)?c.tags:[],addedAt:c.addedAt||new Date().toISOString().split('T')[0]});n++;});document.getElementById('bulkJson').value='';toggleBulkPaste();toast(`Added ${n} clips`,'success');render();}catch{toast('Invalid JSON','error');}
-}
-
-function deleteClip(id){if(!confirm('Delete?'))return;clips=clips.filter(c=>c.id!==id);toast('Removed — export to save','success');render();}
-
-function openEditModal(id){
-  const c=clips.find(x=>x.id===id);if(!c)return;const tg=Array.isArray(c.tags)?c.tags.join(', '):'';
-  document.getElementById('editModal').innerHTML=`<div class="modal-overlay" onclick="if(event.target===this)closeEditModal()"><div class="modal-box"><div class="modal-title">Edit Clip</div><div class="form-grid"><div class="field"><label>Anime</label><input id="edit-anime" value="${esc(c.anime||'')}"></div><div class="field"><label>Scene Type</label><input id="edit-scene" value="${esc(c.sceneType||'')}"></div></div><div class="form-grid"><div class="field"><label>Character</label><input id="edit-character" value="${esc(c.character||'')}"></div><div class="field"><label>Name</label><input id="edit-name" value="${esc(c.name||'')}"></div></div><div class="form-grid"><div class="field"><label>Thumbnail</label><input id="edit-thumb" value="${esc(c.thumbnail||'')}"></div><div class="field"><label>Link</label><input id="edit-link" value="${esc(c.discordLink||'')}"></div></div><div class="form-grid full"><div class="field"><label>Tags</label><input id="edit-tags" value="${esc(tg)}"></div></div><div class="modal-actions"><button class="btn-cancel" onclick="closeEditModal()">CANCEL</button><button class="btn-primary" onclick="saveEdit('${id}')">SAVE</button></div></div></div>`;
-}
-function closeEditModal(){document.getElementById('editModal').innerHTML='';}
-function saveEdit(id){
-  const c=clips.find(x=>x.id===id);if(!c)return;
-  const a=document.getElementById('edit-anime').value.trim(),s=document.getElementById('edit-scene').value.trim(),ch=document.getElementById('edit-character').value.trim(),n=document.getElementById('edit-name').value.trim(),th=document.getElementById('edit-thumb').value.trim(),l=document.getElementById('edit-link').value.trim(),tg=document.getElementById('edit-tags').value.trim();
-  if(!a||!s||!ch||!n||!l){toast('Fill required fields','error');return;}
-  c.anime=a;c.sceneType=s;c.character=ch;c.name=n;c.thumbnail=th;c.discordLink=l;c.tags=tg?tg.split(',').map(t=>t.trim()).filter(Boolean):[];
-  closeEditModal();toast('Updated — export to save','success');render();
-}
-
-function exportData(){const b=new Blob([JSON.stringify(clips,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='data.json';a.click();URL.revokeObjectURL(a.href);toast('Exported','success');}
-function importData(){document.getElementById('importFile').click();}
-function handleImport(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=function(ev){try{const d=JSON.parse(ev.target.result);if(Array.isArray(d)){clips=d;path=[];searchQ='';document.getElementById('search').value='';toast(`Imported ${clips.length} clips`,'success');render();}else toast('Bad format','error');}catch{toast('Invalid JSON','error');}};r.readAsText(f);e.target.value='';}
-function handleSearch(v){searchQ=v.trim();activeTag='';render();}
-function randomClip(){const w=clips.filter(c=>c.discordLink&&c.discordLink!=='#');if(!w.length){toast('No clips','error');return;}const c=w[Math.floor(Math.random()*w.length)];window.open(c.discordLink,'_blank');toast(`Random: ${c.name}`,'success');}
-
-function toast(msg,type){const old=document.querySelector('.toast');if(old)old.remove();const t=document.createElement('div');t.className='toast '+(type||'');t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),3000);}
-
-// ═══════════════════════════════════════
-// VIDEO PREVIEW + COPY
-// ═══════════════════════════════════════
-let previewTimeout;
-function previewIn(w,u){clearTimeout(previewTimeout);const v=w.querySelector('video');if(!v)return;previewTimeout=setTimeout(()=>{if(!v.src||v.src!==u)v.src=u;v.currentTime=0;v.play().catch(()=>{});w.classList.add('previewing');},300);}
-function previewOut(w){clearTimeout(previewTimeout);const v=w.querySelector('video');if(!v)return;w.classList.remove('previewing');v.pause();}
-function copyUrl(btn,u){navigator.clipboard.writeText(u).then(()=>{btn.innerHTML='<svg><use href="#ico-check"/></svg>';btn.classList.add('copied');toast('Copied','success');setTimeout(()=>{btn.innerHTML='<svg><use href="#ico-copy"/></svg>';btn.classList.remove('copied');},1500);}).catch(()=>toast('Failed','error'));}
-
-// ═══════════════════════════════════════
-// PARTICLE CANVAS
-// ═══════════════════════════════════════
-const canvas=document.getElementById('bgCanvas'),ctx=canvas.getContext('2d');
-let particles=[],mouse={x:-999,y:-999};
-
-function resizeCanvas(){canvas.width=innerWidth;canvas.height=innerHeight;}
-addEventListener('resize',resizeCanvas); resizeCanvas();
-document.addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY;});
-document.addEventListener('mouseleave',()=>{mouse.x=-999;mouse.y=-999;});
-
-function createParticles(){
-  particles=[];const n=Math.min(Math.floor((canvas.width*canvas.height)/16000),80);
-  for(let i=0;i<n;i++)particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,vx:(Math.random()-0.5)*0.25,vy:(Math.random()-0.5)*0.25,r:Math.random()*1.5+0.7});
-}
-createParticles(); addEventListener('resize',createParticles);
-
-function draw(){
-  ctx.clearRect(0,0,canvas.width,canvas.height);
-  const s=getComputedStyle(document.documentElement);
-  const dc=s.getPropertyValue('--dot-color').trim(),lc=s.getPropertyValue('--line-color').trim();
-  for(let i=0;i<particles.length;i++){
-    const p=particles[i],dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.sqrt(dx*dx+dy*dy);
-    if(d<100&&d>0){const f=(100-d)/100*0.5;p.vx+=dx/d*f;p.vy+=dy/d*f;}
-    p.vx*=0.988;p.vy*=0.988;p.x+=p.vx;p.y+=p.vy;
-    if(p.x<-10)p.x=canvas.width+10;if(p.x>canvas.width+10)p.x=-10;
-    if(p.y<-10)p.y=canvas.height+10;if(p.y>canvas.height+10)p.y=-10;
-    ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=dc;ctx.fill();
-    for(let j=i+1;j<particles.length;j++){const q=particles[j],cx=p.x-q.x,cy=p.y-q.y,cd=Math.sqrt(cx*cx+cy*cy);
-      if(cd<120){const a=(1-cd/120)*0.05;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=lc.replace(/[\d.]+\)$/,a+')');ctx.lineWidth=0.6;ctx.stroke();}
-    }
-  }
-  requestAnimationFrame(draw);
-}
-draw();
-
-// ═══════════════════════════════════════
-// THEME
-// ═══════════════════════════════════════
-function getStoredTheme(){try{return localStorage.getItem('cv_theme')||'dark';}catch{return'dark';}}
-function applyTheme(t){document.documentElement.setAttribute('data-theme',t);const b=document.getElementById('themeToggle');b.innerHTML=t==='dark'?'<svg><use href="#ico-sun"/></svg>':'<svg><use href="#ico-moon"/></svg>';b.title=t==='dark'?'Light mode':'Dark mode';try{localStorage.setItem('cv_theme',t);}catch{}}
-function toggleTheme(){const c=document.documentElement.getAttribute('data-theme')||'dark';applyTheme(c==='dark'?'light':'dark');}
-applyTheme(getStoredTheme());
-
-// ═══════════════════════════════════════
-// BACK TO TOP
-// ═══════════════════════════════════════
-const backBtn=document.getElementById('backTop');
-window.addEventListener('scroll',()=>{backBtn.classList.toggle('visible',window.scrollY>300);});
-
-// ═══════════════════════════════════════
-// INIT
-// ═══════════════════════════════════════
-loadSharedData();
-</script>
+<div id="impact" popover="manual"><img alt=""><canvas></canvas></div>
+<div id="toast" popover="manual" role="status"></div>
+<script src="wall.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
