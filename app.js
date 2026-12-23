@@ -332,13 +332,17 @@ const visit = v => { if (v) location.hash = url('clip', v.id); };
 
 /* ───────── Download on phones ─────────
    Sakugabooru doesn't let other sites fetch its files, so a script can't save them.
-   Holding a real link to the video can: the phone's own browser does the download. */
+   The phone's own browser can. Android: hold a link to the video. iPhone: open it, then Share,
+   because holding a video link there starts the full-screen player over the menu. */
 const iPhone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 function download(v) {
+  V.pause();
   $('dlLink').href = v.video;
+  $('dlLink').textContent = iPhone ? 'Open the video' : 'Hold this button';
+  $('dl').classList.toggle('ios', iPhone);
   $('dlSteps').innerHTML = (iPhone
-    ? ['Hold the button above until a menu opens.', 'Tap <b>Download Linked File</b>. The video goes to Downloads in the Files app.', 'To get it in Photos, open it in Files, tap Share, then <b>Save Video</b>.']
-    : ['Hold the button above until a menu opens.', 'Tap <b>Download link</b>. The video goes to your Downloads folder.']).map(s => `<li>${s}</li>`).join('');
+    ? ['Tap <b>Open the video</b> below. It may fill your whole screen.', 'If it does, swipe it down or tap the X. The small video page that is left is the right one.', 'Tap Safari’s <b>Share</b> button (the square with an arrow), then <b>Save to Files</b>.', 'Want it in Photos? Open it in the Files app, tap Share, then <b>Save Video</b>.']
+    : ['Hold the button below until a menu opens.', 'Tap <b>Download link</b>. The video goes to your Downloads folder.']).map(s => `<li>${s}</li>`).join('');
   $('dlBrowser').textContent = iPhone ? 'Safari' : 'Chrome';
   $('dl').showModal();
 }

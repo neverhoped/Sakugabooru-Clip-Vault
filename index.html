@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <!-- Raise every ?v= number when a .css or .js file changes, so phones drop their old copy. -->
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <svg hidden>
@@ -86,7 +86,7 @@
   </div>
   <div class="screen" id="screen" tabindex="-1" autofocus>
     <img id="still" alt="">
-    <video id="video" muted playsinline></video>
+    <video id="video" muted playsinline webkit-playsinline></video>
     <canvas id="trail"></canvas>
     <div id="fail" hidden></div>
     <button class="side l" data-do="prev" aria-label="Previous clip"><svg><use href="#i-prev"/></svg></button>
@@ -110,8 +110,8 @@
 
 <dialog id="dl" class="sheet" aria-labelledby="dTitle">
   <div class="phead"><h2 id="dTitle">Download video</h2><button class="ico" data-do="closedl" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
-  <a class="big" id="dlLink" target="_blank" rel="noopener">Hold this button</a>
   <ol id="dlSteps"></ol>
+  <a class="big" id="dlLink" target="_blank" rel="noopener">Open the video</a>
   <p>Opened this page inside Discord or another app? Open it in <span id="dlBrowser"></span> first.</p>
 </dialog>
 
@@ -150,7 +150,7 @@
 
 <div id="impact" popover="manual"><img alt=""><canvas></canvas></div>
 <div id="toast" popover="manual" role="status"></div>
-<script src="wall.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="wall.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
