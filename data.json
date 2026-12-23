@@ -3756,9 +3756,12 @@
       "Beams",
       "Lightning",
       "Impact frames",
-      "Debris"
+      "Debris",
+      "Eye",
+      "Gun"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_299654",
@@ -3773,9 +3776,12 @@
       "Running",
       "Ice",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Beams",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273339",
@@ -3790,9 +3796,13 @@
       "Beams",
       "Lightning",
       "Mecha",
-      "Running"
+      "Running",
+      "Missiles",
+      "Explosions",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_316928",
@@ -3806,9 +3816,11 @@
       "Fighting",
       "Fire",
       "Hair",
-      "Effects"
+      "Effects",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_316600",
@@ -3823,9 +3835,12 @@
       "Explosions",
       "Creatures",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Blood",
+      "Animals"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_316588",
@@ -3840,9 +3855,12 @@
       "Fire",
       "Explosions",
       "Impact frames",
-      "Morphing"
+      "Morphing",
+      "Blood",
+      "Animals"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_316586",
@@ -3857,9 +3875,11 @@
       "Impact frames",
       "Creatures",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_115311",
@@ -3874,9 +3894,12 @@
       "Ice",
       "Lightning",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Debris",
+      "Gun"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_61853",
@@ -3892,7 +3915,8 @@
       "Character acting",
       "Smears"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_224220",
@@ -3907,9 +3931,11 @@
       "Running",
       "Smears",
       "Smoke",
-      "Background animation"
+      "Background animation",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_282381",
@@ -3923,9 +3949,11 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_298677",
@@ -3940,9 +3968,13 @@
       "Impact frames",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Punch",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_58656",
@@ -3956,9 +3988,12 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Hand",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_200174",
@@ -3972,9 +4007,13 @@
       "Fighting",
       "Beams",
       "Debris",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Axe",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_200138",
@@ -3990,7 +4029,8 @@
       "Debris",
       "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_200178",
@@ -4005,9 +4045,11 @@
       "Smears",
       "Smoke",
       "Wind",
-      "Debris"
+      "Debris",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_146396",
@@ -4021,9 +4063,12 @@
       "Fighting",
       "Background animation",
       "Smears",
-      "Debris"
+      "Debris",
+      "Blood",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_222713",
@@ -4038,9 +4083,11 @@
       "Lightning",
       "Smears",
       "Sparks",
-      "Debris"
+      "Debris",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_258399",
@@ -4054,9 +4101,11 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Debris"
+      "Debris",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_283857",
@@ -4071,9 +4120,11 @@
       "Running",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_187651",
@@ -4088,9 +4139,11 @@
       "Ice",
       "Lightning",
       "Impact frames",
-      "Running"
+      "Running",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_178459",
@@ -4104,9 +4157,11 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Debris"
+      "Debris",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_185184",
@@ -4120,9 +4175,12 @@
       "Fighting",
       "Explosions",
       "Smears",
-      "Debris"
+      "Debris",
+      "Punch",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_169797",
@@ -4136,9 +4194,12 @@
       "Fighting",
       "Lightning",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_176759",
@@ -4152,9 +4213,14 @@
       "Fighting",
       "Liquid",
       "Smears",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Blood",
+      "Falling",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_271384",
@@ -4168,9 +4234,11 @@
       "Explosions",
       "Character acting",
       "Smears",
-      "Effects"
+      "Effects",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_315634",
@@ -4182,9 +4250,12 @@
     "discordLink": "https://www.sakugabooru.com/data/088968aeb063fd6b15772fd10eec9ce7.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_66370",
@@ -4200,7 +4271,8 @@
       "Smears",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_64105",
@@ -4215,9 +4287,11 @@
       "Lightning",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_315377",
@@ -4232,9 +4306,11 @@
       "Liquid",
       "Smears",
       "Sparks",
-      "Debris"
+      "Debris",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_278505",
@@ -4249,9 +4325,12 @@
       "Ice",
       "Lightning",
       "Impact frames",
-      "Running"
+      "Running",
+      "Knife",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280173",
@@ -4266,9 +4345,11 @@
       "Lightning",
       "Beams",
       "Smears",
-      "Wind"
+      "Wind",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280523",
@@ -4283,9 +4364,12 @@
       "Explosions",
       "Lightning",
       "Running",
-      "Walk cycle"
+      "Walk cycle",
+      "Beams",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280620",
@@ -4299,9 +4383,13 @@
       "Fighting",
       "Smears",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Debris",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_282401",
@@ -4314,9 +4402,12 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Debris"
+      "Debris",
+      "Fire",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_314159",
@@ -4331,9 +4422,14 @@
       "Lightning",
       "Running",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Debris",
+      "Hand",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_295424",
@@ -4348,9 +4444,13 @@
       "Lightning",
       "Impact frames",
       "Running",
-      "Smears"
+      "Smears",
+      "Gun",
+      "Creatures",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_315278",
@@ -4365,9 +4465,12 @@
       "Lightning",
       "Smears",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Sword",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_255973",
@@ -4381,9 +4484,11 @@
       "Fighting",
       "Character acting",
       "Debris",
-      "Smoke"
+      "Smoke",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_255978",
@@ -4396,9 +4501,12 @@
     "tags": [
       "Background animation",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Creatures"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256002",
@@ -4412,9 +4520,12 @@
       "Fighting",
       "Debris",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256004",
@@ -4428,9 +4539,13 @@
       "Ice",
       "Running",
       "Smoke",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Lightning",
+      "Water"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_269946",
@@ -4445,9 +4560,11 @@
       "Liquid",
       "Running",
       "Smears",
-      "Debris"
+      "Debris",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_133713",
@@ -4462,9 +4579,12 @@
       "Fire",
       "Impact frames",
       "Character acting",
-      "Smears"
+      "Smears",
+      "Kick",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_107214",
@@ -4477,9 +4597,12 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Knife",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_305822",
@@ -4494,9 +4617,11 @@
       "Explosions",
       "Creatures",
       "Impact frames",
-      "Liquid"
+      "Liquid",
+      "Water"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_305315",
@@ -4512,7 +4637,8 @@
       "Wind",
       "Background animation"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_87258",
@@ -4526,9 +4652,11 @@
       "Beams",
       "Explosions",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_241232",
@@ -4541,9 +4669,13 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Gun",
+      "Knife",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_239068",
@@ -4558,9 +4690,11 @@
       "Beams",
       "Explosions",
       "Mecha",
-      "Impact frames"
+      "Impact frames",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_249040",
@@ -4575,9 +4709,12 @@
       "Liquid",
       "Running",
       "Smears",
-      "Debris"
+      "Debris",
+      "Pole",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_287806",
@@ -4591,9 +4728,11 @@
       "Character acting",
       "Crying",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_290889",
@@ -4608,9 +4747,13 @@
       "Lightning",
       "Fire",
       "Explosions",
-      "Impact frames"
+      "Impact frames",
+      "Debris",
+      "Punch",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_243592",
@@ -4625,9 +4768,11 @@
       "Fire",
       "Explosions",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_238941",
@@ -4642,9 +4787,11 @@
       "Flying",
       "Lightning",
       "Liquid",
-      "Impact frames"
+      "Impact frames",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_296720",
@@ -4661,7 +4808,8 @@
       "Smears",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_296727",
@@ -4676,9 +4824,11 @@
       "Flying",
       "Black and white",
       "Impact frames",
-      "Creatures"
+      "Creatures",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_310541",
@@ -4693,9 +4843,12 @@
       "Fire",
       "Running",
       "Impact frames",
-      "Black and white"
+      "Black and white",
+      "Sword",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_213583",
@@ -4709,9 +4862,12 @@
       "Character acting",
       "Fire",
       "Smears",
-      "Effects"
+      "Effects",
+      "Hand",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_311237",
@@ -4726,9 +4882,12 @@
       "Mecha",
       "Running",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Jumping",
+      "Gun"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280009",
@@ -4743,9 +4902,12 @@
       "Falling",
       "Explosions",
       "Character acting",
-      "Smears"
+      "Smears",
+      "Chains",
+      "Scythe"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_314203",
@@ -4758,9 +4920,12 @@
     "tags": [
       "Fighting",
       "Explosions",
-      "Smoke"
+      "Smoke",
+      "Jumping",
+      "Dash"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_285099",
@@ -4775,7 +4940,8 @@
       "Debris",
       "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280513",
@@ -4788,9 +4954,13 @@
     "tags": [
       "Fighting",
       "Wind",
-      "Effects"
+      "Effects",
+      "Sword",
+      "Pole",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_258920",
@@ -4803,9 +4973,12 @@
     "tags": [
       "Fighting",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Dash"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280739",
@@ -4819,9 +4992,13 @@
       "Fighting",
       "Liquid",
       "Smears",
-      "Wind"
+      "Wind",
+      "Sword",
+      "Axe",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256153",
@@ -4835,9 +5012,12 @@
       "Fighting",
       "Running",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Jumping",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_314869",
@@ -4852,9 +5032,12 @@
       "Explosions",
       "Smears",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Punch",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_312354",
@@ -4869,9 +5052,11 @@
       "Lightning",
       "Running",
       "Impact frames",
-      "Creatures"
+      "Creatures",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_305821",
@@ -4884,9 +5069,12 @@
     "tags": [
       "Character acting",
       "Fabric",
-      "Smears"
+      "Smears",
+      "Hand",
+      "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250133",
@@ -4900,9 +5088,13 @@
       "Fighting",
       "Smears",
       "Sparks",
-      "Cgi"
+      "Cgi",
+      "Jumping",
+      "Gun",
+      "Dash"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_281093",
@@ -4916,9 +5108,12 @@
       "Fighting",
       "Explosions",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Lightning",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_33289",
@@ -4930,9 +5125,11 @@
     "discordLink": "https://www.sakugabooru.com/data/773335f327eece4b4a34378c47458d19.mp4",
     "tags": [
       "Rotation",
-      "Smears"
+      "Smears",
+      "Beams"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_215133",
@@ -4944,9 +5141,12 @@
     "discordLink": "https://www.sakugabooru.com/data/5a89d794a98328fa1a247dc69655cedd.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_88022",
@@ -4959,9 +5159,12 @@
     "tags": [
       "Fighting",
       "Debris",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Scythe"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_54846",
@@ -4974,9 +5177,11 @@
     "tags": [
       "Hair",
       "Liquid",
-      "Morphing"
+      "Morphing",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_247699",
@@ -4990,7 +5195,8 @@
       "Character acting",
       "Hair"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_304457",
@@ -5002,9 +5208,12 @@
     "discordLink": "https://www.sakugabooru.com/data/54fcb284f13ab9afdb4bdb5bbb81c948.mp4",
     "tags": [
       "Character acting",
-      "Fabric"
+      "Fabric",
+      "Fire",
+      "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_304466",
@@ -5019,9 +5228,12 @@
       "Liquid",
       "Rotation",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_304484",
@@ -5036,9 +5248,13 @@
       "Fabric",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Chains",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_137784",
@@ -5053,9 +5269,11 @@
       "Creatures",
       "Hair",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_106390",
@@ -5070,9 +5288,13 @@
       "Beams",
       "Impact frames",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Dragon",
+      "Creatures",
+      "Wind"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_293583",
@@ -5087,9 +5309,13 @@
       "Debris",
       "Impact frames",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Eye",
+      "Pole",
+      "Spinning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_301777",
@@ -5104,9 +5330,13 @@
       "Flying",
       "Creatures",
       "Impact frames",
-      "Background animation"
+      "Background animation",
+      "Sword",
+      "Sparks",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_313316",
@@ -5121,9 +5351,11 @@
       "Character acting",
       "Debris",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_314651",
@@ -5138,9 +5370,12 @@
       "Debris",
       "Impact frames",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Blood",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_313307",
@@ -5156,7 +5391,8 @@
       "Morphing",
       "Smears"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_151380",
@@ -5171,9 +5407,13 @@
       "Debris",
       "Running",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Chains",
+      "Lightning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_296222",
@@ -5188,9 +5428,11 @@
       "Explosions",
       "Impact frames",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_13628",
@@ -5203,9 +5445,11 @@
     "tags": [
       "Fighting",
       "Creatures",
-      "Background animation"
+      "Background animation",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_82682",
@@ -5220,9 +5464,13 @@
       "Debris",
       "Fabric",
       "Liquid",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Jumping",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_208247",
@@ -5237,9 +5485,12 @@
       "Beams",
       "Lightning",
       "Hair",
-      "Debris"
+      "Debris",
+      "Explosions",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292931",
@@ -5254,9 +5505,12 @@
       "Explosions",
       "Fire",
       "Flying",
-      "Impact frames"
+      "Impact frames",
+      "Debris",
+      "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_295695",
@@ -5271,9 +5525,12 @@
       "Creatures",
       "Fire",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Flying",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_170677",
@@ -5288,9 +5545,12 @@
       "Debris",
       "Hair",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Punch",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_312149",
@@ -5303,9 +5563,12 @@
     "tags": [
       "Lightning",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Sword",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_311859",
@@ -5320,9 +5583,12 @@
       "Explosions",
       "Impact frames",
       "Liquid",
-      "Rotation"
+      "Rotation",
+      "Sword",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_311844",
@@ -5337,9 +5603,14 @@
       "Falling",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Water",
+      "Jumping",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_227392",
@@ -5353,9 +5624,13 @@
       "Fighting",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Blood",
+      "Black and white"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_227395",
@@ -5370,9 +5645,12 @@
       "Debris",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_144486",
@@ -5387,9 +5665,12 @@
       "Flying",
       "Running",
       "Fabric",
-      "Smears"
+      "Smears",
+      "Hammer",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_269322",
@@ -5403,9 +5684,12 @@
       "Fighting",
       "Fabric",
       "Liquid",
-      "Rotation"
+      "Rotation",
+      "Sword",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_214992",
@@ -5420,9 +5704,12 @@
       "Lightning",
       "Impact frames",
       "Debris",
-      "Smears"
+      "Smears",
+      "Explosions",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_293584",
@@ -5437,9 +5724,13 @@
       "Running",
       "Impact frames",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Dash",
+      "Blood",
+      "Pole"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_284895",
@@ -5456,7 +5747,8 @@
       "Liquid",
       "Smears"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_242216",
@@ -5471,9 +5763,11 @@
       "Debris",
       "Smears",
       "Sparks",
-      "Wind"
+      "Wind",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_249892",
@@ -5490,7 +5784,8 @@
       "Smoke",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_309181",
@@ -5505,9 +5800,12 @@
       "Creatures",
       "Explosions",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Flying",
+      "Beams"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_145367",
@@ -5519,9 +5817,14 @@
     "discordLink": "https://www.sakugabooru.com/data/c22dcf62ad130507f76ce6de7ddf6a5b.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Gun",
+      "Debris",
+      "Smoke",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_306744",
@@ -5537,7 +5840,8 @@
       "Smoke",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_305997",
@@ -5549,9 +5853,12 @@
     "discordLink": "https://www.sakugabooru.com/data/6de71d581aefc441fdff6174a2e92acc.mp4",
     "tags": [
       "Effects",
-      "Wind"
+      "Wind",
+      "Blood",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_304481",
@@ -5566,9 +5873,13 @@
       "Fabric",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Blood",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_226214",
@@ -5582,9 +5893,12 @@
       "Creatures",
       "Hair",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302865",
@@ -5599,9 +5913,11 @@
       "Fire",
       "Running",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_232670",
@@ -5616,9 +5932,12 @@
       "Lightning",
       "Liquid",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Ice",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_282399",
@@ -5631,9 +5950,11 @@
     "tags": [
       "Running",
       "Debris",
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_133818",
@@ -5648,9 +5969,11 @@
       "Running",
       "Liquid",
       "Debris",
-      "Smears"
+      "Smears",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_145212",
@@ -5665,9 +5988,11 @@
       "Rotation",
       "Smears",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Pole"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_228777",
@@ -5682,9 +6007,11 @@
       "Fire",
       "Impact frames",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_228611",
@@ -5699,9 +6026,11 @@
       "Fire",
       "Lightning",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_128580",
@@ -5715,7 +6044,8 @@
       "Effects",
       "Lightning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_128150",
@@ -5726,9 +6056,11 @@
     "thumbnail": "https://www.sakugabooru.com/data/preview/d396157a5cf9aa4a06201627dc917563.jpg",
     "discordLink": "https://www.sakugabooru.com/data/d396157a5cf9aa4a06201627dc917563.mp4",
     "tags": [
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302277",
@@ -5743,9 +6075,13 @@
       "Running",
       "Fabric",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Pole",
+      "Gun",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302335",
@@ -5759,9 +6095,11 @@
       "Fighting",
       "Creatures",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302354",
@@ -5776,9 +6114,12 @@
       "Lightning",
       "Running",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_296024",
@@ -5793,9 +6134,14 @@
       "Explosions",
       "Fire",
       "Mecha",
-      "Impact frames"
+      "Impact frames",
+      "Sword",
+      "Gun",
+      "Lightning",
+      "Creatures"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302125",
@@ -5809,9 +6155,11 @@
       "Explosions",
       "Lightning",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302156",
@@ -5826,9 +6174,11 @@
       "Creatures",
       "Flying",
       "Missiles",
-      "Smears"
+      "Smears",
+      "Dragon"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302292",
@@ -5841,9 +6191,11 @@
     "tags": [
       "Dancing",
       "Performance",
-      "Sports"
+      "Sports",
+      "Spinning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_302293",
@@ -5857,9 +6209,12 @@
       "Dancing",
       "Performance",
       "Sports",
-      "Cgi"
+      "Cgi",
+      "Spinning",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_301167",
@@ -5873,9 +6228,12 @@
       "Fighting",
       "Fabric",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Kick",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_240721",
@@ -5890,9 +6248,11 @@
       "Hair",
       "Liquid",
       "Smears",
-      "Wind"
+      "Wind",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_216085",
@@ -5907,9 +6267,12 @@
       "Creatures",
       "Explosions",
       "Impact frames",
-      "Running"
+      "Running",
+      "Debris",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_300988",
@@ -5923,9 +6286,12 @@
       "Character acting",
       "Hair",
       "Smoke",
-      "Walk cycle"
+      "Walk cycle",
+      "Eye",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_220170",
@@ -5940,9 +6306,12 @@
       "Fire",
       "Lightning",
       "Impact frames",
-      "Creatures"
+      "Creatures",
+      "Blood",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_220169",
@@ -5956,9 +6325,13 @@
       "Fighting",
       "Creatures",
       "Ice",
-      "Cgi"
+      "Cgi",
+      "Eye",
+      "Kick",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_238168",
@@ -5973,9 +6346,12 @@
       "Falling",
       "Running",
       "Smears",
-      "Western"
+      "Western",
+      "Flying",
+      "Wind"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_238270",
@@ -5990,9 +6366,11 @@
       "Creatures",
       "Flying",
       "Liquid",
-      "Western"
+      "Western",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_154463",
@@ -6007,9 +6385,12 @@
       "Creatures",
       "Fabric",
       "Smears",
-      "Western"
+      "Western",
+      "Sword",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_300211",
@@ -6020,9 +6401,12 @@
     "thumbnail": "https://www.sakugabooru.com/data/preview/48b871a9007dfa574d3846014b0ad6f2.jpg",
     "discordLink": "https://www.sakugabooru.com/data/48b871a9007dfa574d3846014b0ad6f2.mp4",
     "tags": [
-      "Effects"
+      "Effects",
+      "Pole",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256845",
@@ -6037,9 +6421,11 @@
       "Fabric",
       "Impact frames",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_202044",
@@ -6054,9 +6440,13 @@
       "Running",
       "Background animation",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Kick",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_294616",
@@ -6071,9 +6461,12 @@
       "Explosions",
       "Fire",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_294706",
@@ -6087,9 +6480,11 @@
       "Fighting",
       "Creatures",
       "Fire",
-      "Smears"
+      "Smears",
+      "Magic"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_277485",
@@ -6104,9 +6499,11 @@
       "Lightning",
       "Running",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_276908",
@@ -6120,9 +6517,11 @@
       "Fighting",
       "Impact frames",
       "Smears",
-      "Wind"
+      "Wind",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_294114",
@@ -6137,9 +6536,11 @@
       "Creatures",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_287652",
@@ -6154,9 +6555,12 @@
       "Creatures",
       "Explosions",
       "Liquid",
-      "Smoke"
+      "Smoke",
+      "Fire",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_188442",
@@ -6168,9 +6572,12 @@
     "discordLink": "https://www.sakugabooru.com/data/273172d4258aca2cd152300376efcb4b.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Eye",
+      "Creatures"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_240634",
@@ -6184,9 +6591,14 @@
       "Mecha",
       "Debris",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Explosions",
+      "Fire",
+      "Smoke",
+      "Instruments"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_240701",
@@ -6201,9 +6613,12 @@
       "Creatures",
       "Flying",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Water",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273323",
@@ -6215,9 +6630,11 @@
     "discordLink": "https://www.sakugabooru.com/data/75cc2c9be42ef66e7a12662e907c50ed.mp4",
     "tags": [
       "Character acting",
-      "Smears"
+      "Smears",
+      "Hair"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292495",
@@ -6232,9 +6649,11 @@
       "Creatures",
       "Falling",
       "Lightning",
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292942",
@@ -6249,9 +6668,12 @@
       "Creatures",
       "Running",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Magic",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292538",
@@ -6264,9 +6686,12 @@
     "tags": [
       "Fighting",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_228576",
@@ -6283,7 +6708,8 @@
       "Impact frames",
       "Sparks"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_240563",
@@ -6298,9 +6724,12 @@
       "Explosions",
       "Lightning",
       "Running",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Magic"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_291259",
@@ -6314,9 +6743,12 @@
       "Fighting",
       "Fire",
       "Character acting",
-      "Western"
+      "Western",
+      "Water",
+      "Lightning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292029",
@@ -6330,9 +6762,12 @@
       "Fire",
       "Black and white",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Magic",
+      "Lightning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292266",
@@ -6344,9 +6779,11 @@
     "discordLink": "https://www.sakugabooru.com/data/10717fbf677373ff6a928ed5dbfef759.mp4",
     "tags": [
       "Running",
-      "Effects"
+      "Effects",
+      "Wind"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292546",
@@ -6361,9 +6798,12 @@
       "Crying",
       "Lightning",
       "Impact frames",
-      "Sparks"
+      "Sparks",
+      "Smoke",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273321",
@@ -6377,9 +6817,12 @@
       "Explosions",
       "Fire",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_57193",
@@ -6391,9 +6834,13 @@
     "discordLink": "https://www.sakugabooru.com/data/7d7533dc403ac8dcf0c8a850f5eb472c.mp4",
     "tags": [
       "Liquid",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Blood",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_286563",
@@ -6408,9 +6855,12 @@
       "Fire",
       "Impact frames",
       "Liquid",
-      "Running"
+      "Running",
+      "Sword",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_66160",
@@ -6424,9 +6874,12 @@
       "Fighting",
       "Background animation",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Sword",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_292401",
@@ -6440,9 +6893,12 @@
       "Fighting",
       "Fabric",
       "Sparks",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_77631",
@@ -6457,9 +6913,12 @@
       "Debris",
       "Liquid",
       "Smears",
-      "Wind"
+      "Wind",
+      "Punch",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_246877",
@@ -6472,9 +6931,12 @@
     "tags": [
       "Beams",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Tool",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_291218",
@@ -6491,7 +6953,8 @@
       "Hair",
       "Western"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_291263",
@@ -6505,9 +6968,12 @@
       "Dancing",
       "Performance",
       "Character acting",
-      "Rotation"
+      "Rotation",
+      "Flying",
+      "Wind"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289771",
@@ -6522,9 +6988,11 @@
       "Creatures",
       "Lightning",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Beams"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289770",
@@ -6539,9 +7007,12 @@
       "Explosions",
       "Fire",
       "Lightning",
-      "Smears"
+      "Smears",
+      "Smoke",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_290269",
@@ -6556,9 +7027,12 @@
       "Lightning",
       "Liquid",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Punch",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_290556",
@@ -6573,9 +7047,11 @@
       "Fire",
       "Impact frames",
       "Liquid",
-      "Rotation"
+      "Rotation",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_175700",
@@ -6590,9 +7066,11 @@
       "Background animation",
       "Debris",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288697",
@@ -6607,9 +7085,13 @@
       "Creatures",
       "Fire",
       "Lightning",
-      "Liquid"
+      "Liquid",
+      "Sword",
+      "Chains",
+      "Dragon"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_190091",
@@ -6624,9 +7106,11 @@
       "Beams",
       "Explosions",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_79201",
@@ -6640,9 +7124,13 @@
       "Fighting",
       "Debris",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Jumping",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_235422",
@@ -6657,9 +7145,11 @@
       "Fire",
       "Impact frames",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_216468",
@@ -6672,9 +7162,13 @@
     "tags": [
       "Fighting",
       "Falling",
-      "Liquid"
+      "Liquid",
+      "Sword",
+      "Knife",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_193052",
@@ -6687,9 +7181,11 @@
     "tags": [
       "Character acting",
       "Fabric",
-      "Smears"
+      "Smears",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_218732",
@@ -6704,9 +7200,11 @@
       "Creatures",
       "Fire",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_282421",
@@ -6723,7 +7221,8 @@
       "Lightning",
       "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_239810",
@@ -6736,9 +7235,13 @@
     "tags": [
       "Fighting",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Lightning",
+      "Sword",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_239813",
@@ -6751,9 +7254,12 @@
     "tags": [
       "Fighting",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Lightning",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_281204",
@@ -6768,9 +7274,11 @@
       "Running",
       "Smears",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_286365",
@@ -6785,9 +7293,12 @@
       "Fire",
       "Impact frames",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Animals",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289614",
@@ -6799,9 +7310,12 @@
     "discordLink": "https://www.sakugabooru.com/data/e43c072e7ea7329297225ab40311bb2f.mp4",
     "tags": [
       "Liquid",
-      "Effects"
+      "Effects",
+      "Water",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289611",
@@ -6816,9 +7330,11 @@
       "Fire",
       "Impact frames",
       "Smoke",
-      "Hair"
+      "Hair",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_289412",
@@ -6830,9 +7346,11 @@
     "discordLink": "https://www.sakugabooru.com/data/31f43cb20265523c77353379e04f5352.mp4",
     "tags": [
       "Hair",
-      "Lightning"
+      "Lightning",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288137",
@@ -6843,9 +7361,12 @@
     "thumbnail": "https://www.sakugabooru.com/data/preview/e9c625dbd5029b6f0236904279f86501.jpg",
     "discordLink": "https://www.sakugabooru.com/data/e9c625dbd5029b6f0236904279f86501.mp4",
     "tags": [
-      "Smears"
+      "Smears",
+      "Sword",
+      "Knife"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_263191",
@@ -6860,9 +7381,11 @@
       "Creatures",
       "Impact frames",
       "Liquid",
-      "Morphing"
+      "Morphing",
+      "Chains"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_274397",
@@ -6877,9 +7400,12 @@
       "Fire",
       "Lightning",
       "Impact frames",
-      "Running"
+      "Running",
+      "Creatures",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_199293",
@@ -6895,7 +7421,8 @@
       "Mecha",
       "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_272730",
@@ -6910,9 +7437,12 @@
       "Impact frames",
       "Debris",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Flying",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_244458",
@@ -6927,9 +7457,11 @@
       "Impact frames",
       "Background animation",
       "Debris",
-      "Smears"
+      "Smears",
+      "Falling"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_38059",
@@ -6944,9 +7476,12 @@
       "Impact frames",
       "Liquid",
       "Smears",
-      "Debris"
+      "Debris",
+      "Sword",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_281130",
@@ -6961,9 +7496,12 @@
       "Beams",
       "Fire",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Sword",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_175918",
@@ -6978,9 +7516,12 @@
       "Creatures",
       "Liquid",
       "Debris",
-      "Smoke"
+      "Smoke",
+      "Sword",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250176",
@@ -6993,9 +7534,11 @@
     "tags": [
       "Character acting",
       "Creatures",
-      "Smears"
+      "Smears",
+      "Axe"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250175",
@@ -7011,7 +7554,8 @@
       "Liquid",
       "Smears"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_252447",
@@ -7026,9 +7570,12 @@
       "Creatures",
       "Debris",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Falling",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_267636",
@@ -7043,9 +7590,11 @@
       "Beams",
       "Flying",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_75399",
@@ -7059,9 +7608,13 @@
       "Fighting",
       "Creatures",
       "Impact frames",
-      "Western"
+      "Western",
+      "Sword",
+      "Debris",
+      "Hammer"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_86523",
@@ -7076,9 +7629,12 @@
       "Beams",
       "Explosions",
       "Genga",
-      "Impact frames"
+      "Impact frames",
+      "Lightning",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_240078",
@@ -7093,9 +7649,12 @@
       "Creatures",
       "Background animation",
       "Smears",
-      "Wind"
+      "Wind",
+      "Knife",
+      "Kick"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_253214",
@@ -7110,9 +7669,12 @@
       "Creatures",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Blood",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_194536",
@@ -7126,9 +7688,11 @@
       "Fighting",
       "Fire",
       "Liquid",
-      "Wind"
+      "Wind",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_261849",
@@ -7142,9 +7706,11 @@
       "Fighting",
       "Character acting",
       "Smears",
-      "Wind"
+      "Wind",
+      "Magic"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_185231",
@@ -7159,9 +7725,12 @@
       "Explosions",
       "Mecha",
       "Impact frames",
-      "Running"
+      "Running",
+      "Punch",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256483",
@@ -7178,7 +7747,8 @@
       "Impact frames",
       "Smears"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_170704",
@@ -7193,9 +7763,11 @@
       "Liquid",
       "Running",
       "Smears",
-      "Debris"
+      "Debris",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_256568",
@@ -7210,9 +7782,11 @@
       "Hair",
       "Debris",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_262833",
@@ -7226,9 +7800,12 @@
       "Creatures",
       "Morphing",
       "Smears",
-      "Animals"
+      "Animals",
+      "Liquid",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_219464",
@@ -7243,9 +7820,11 @@
       "Black and white",
       "Explosions",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_204551",
@@ -7260,9 +7839,12 @@
       "Explosions",
       "Smears",
       "Smoke",
-      "Wind"
+      "Wind",
+      "Debris",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_141814",
@@ -7276,9 +7858,11 @@
       "Character acting",
       "Creatures",
       "Liquid",
-      "Fabric"
+      "Fabric",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_185236",
@@ -7292,9 +7876,11 @@
       "Fighting",
       "Background animation",
       "Debris",
-      "Fabric"
+      "Fabric",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_203293",
@@ -7309,9 +7895,11 @@
       "Black and white",
       "Character acting",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_220071",
@@ -7325,9 +7913,12 @@
       "Fighting",
       "Fire",
       "Debris",
-      "Smoke"
+      "Smoke",
+      "Magic",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_146023",
@@ -7342,9 +7933,12 @@
       "Black and white",
       "Lightning",
       "Liquid",
-      "Impact frames"
+      "Impact frames",
+      "Blood",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_286238",
@@ -7359,9 +7953,13 @@
       "Impact frames",
       "Liquid",
       "Rotation",
-      "Running"
+      "Running",
+      "Water",
+      "Debris",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288574",
@@ -7376,9 +7974,11 @@
       "Liquid",
       "Running",
       "Background animation",
-      "Cgi"
+      "Cgi",
+      "Water"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288780",
@@ -7393,9 +7993,12 @@
       "Creatures",
       "Lightning",
       "Running",
-      "Smears"
+      "Smears",
+      "Jumping",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_232431",
@@ -7410,9 +8013,13 @@
       "Explosions",
       "Impact frames",
       "Running",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Lightning",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_285769",
@@ -7427,9 +8034,12 @@
       "Lightning",
       "Liquid",
       "Impact frames",
-      "Hair"
+      "Hair",
+      "Flying",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_285566",
@@ -7445,7 +8055,8 @@
       "Smears",
       "Western"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_275237",
@@ -7460,9 +8071,11 @@
       "Fire",
       "Liquid",
       "Hair",
-      "Smears"
+      "Smears",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_217052",
@@ -7474,9 +8087,11 @@
     "discordLink": "https://www.sakugabooru.com/data/d376ee6014016e37a411fa0a74de676d.mp4",
     "tags": [
       "Fire",
-      "Fabric"
+      "Fabric",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_263316",
@@ -7490,9 +8105,11 @@
       "Fighting",
       "Fabric",
       "Impact frames",
-      "Smears"
+      "Smears",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_252351",
@@ -7507,9 +8124,12 @@
       "Debris",
       "Impact frames",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Pole"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_117951",
@@ -7524,9 +8144,12 @@
       "Lightning",
       "Liquid",
       "Debris",
-      "Cgi"
+      "Cgi",
+      "Blood",
+      "Chains"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_128689",
@@ -7541,9 +8164,12 @@
       "Black and white",
       "Impact frames",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Kick",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_133333",
@@ -7556,9 +8182,11 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273018",
@@ -7573,9 +8201,13 @@
       "Explosions",
       "Fire",
       "Falling",
-      "Smears"
+      "Smears",
+      "Punch",
+      "Flying",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_272920",
@@ -7590,9 +8222,11 @@
       "Beams",
       "Fire",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Explosions"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_273019",
@@ -7607,9 +8241,12 @@
       "Lightning",
       "Impact frames",
       "Smears",
-      "Debris"
+      "Debris",
+      "Beams",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_163348",
@@ -7623,9 +8260,12 @@
       "Explosions",
       "Liquid",
       "Fabric",
-      "Smoke"
+      "Smoke",
+      "Blood",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_196837",
@@ -7640,9 +8280,11 @@
       "Character acting",
       "Lightning",
       "Liquid",
-      "Smears"
+      "Smears",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_206716",
@@ -7657,9 +8299,11 @@
       "Explosions",
       "Impact frames",
       "Character acting",
-      "Sparks"
+      "Sparks",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_246041",
@@ -7674,9 +8318,12 @@
       "Running",
       "Debris",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_195792",
@@ -7693,7 +8340,8 @@
       "Smears",
       "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_208869",
@@ -7708,9 +8356,11 @@
       "Beams",
       "Creatures",
       "Liquid",
-      "Running"
+      "Running",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_286801",
@@ -7725,9 +8375,12 @@
       "Mecha",
       "Impact frames",
       "Running",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Smoke"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_261892",
@@ -7742,9 +8395,11 @@
       "Fire",
       "Lightning",
       "Impact frames",
-      "Liquid"
+      "Liquid",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_262607",
@@ -7759,9 +8414,12 @@
       "Beams",
       "Flying",
       "Lightning",
-      "Impact frames"
+      "Impact frames",
+      "Sword",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288492",
@@ -7776,7 +8434,8 @@
       "Creatures",
       "Liquid"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_281900",
@@ -7791,9 +8450,11 @@
       "Impact frames",
       "Liquid",
       "Rotation",
-      "Smears"
+      "Smears",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_144127",
@@ -7807,9 +8468,12 @@
       "Fighting",
       "Lightning",
       "Impact frames",
-      "Debris"
+      "Debris",
+      "Sword",
+      "Chains"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_288420",
@@ -7823,9 +8487,13 @@
       "Fighting",
       "Beams",
       "Debris",
-      "Smears"
+      "Smears",
+      "Explosions",
+      "Fire",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_287237",
@@ -7840,9 +8508,11 @@
       "Fire",
       "Creatures",
       "Liquid",
-      "Missiles"
+      "Missiles",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_280625",
@@ -7859,7 +8529,8 @@
       "Impact frames",
       "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_278326",
@@ -7874,9 +8545,11 @@
       "Creatures",
       "Explosions",
       "Lightning",
-      "Black and white"
+      "Black and white",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_154475",
@@ -7891,9 +8564,11 @@
       "Explosions",
       "Fire",
       "Falling",
-      "Impact frames"
+      "Impact frames",
+      "Chains"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_120554",
@@ -7907,9 +8582,12 @@
       "Hair",
       "Liquid",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Water",
+      "Hand"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_178406",
@@ -7921,9 +8599,11 @@
     "discordLink": "https://www.sakugabooru.com/data/6ad4f573dae96669c7e8d09339552d0e.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_238148",
@@ -7937,9 +8617,14 @@
       "Fighting",
       "Liquid",
       "Smears",
-      "Western"
+      "Western",
+      "Knife",
+      "Sword",
+      "Blood",
+      "Slice"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_281251",
@@ -7954,9 +8639,11 @@
       "Flying",
       "Impact frames",
       "Smears",
-      "Character acting"
+      "Character acting",
+      "Fire"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_135847",
@@ -7971,9 +8658,12 @@
       "Impact frames",
       "Debris",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_204767",
@@ -7988,9 +8678,13 @@
       "Creatures",
       "Liquid",
       "Smears",
-      "Hair"
+      "Hair",
+      "Axe",
+      "Hammer",
+      "Debris"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_182258",
@@ -8005,9 +8699,11 @@
       "Hair",
       "Smears",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_166857",
@@ -8020,9 +8716,12 @@
     "tags": [
       "Fighting",
       "Smoke",
-      "Sparks"
+      "Sparks",
+      "Knife",
+      "Blood"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250881",
@@ -8037,9 +8736,12 @@
       "Beams",
       "Impact frames",
       "Hair",
-      "Sparks"
+      "Sparks",
+      "Magic",
+      "Flying"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_154461",
@@ -8053,9 +8755,11 @@
       "Fabric",
       "Morphing",
       "Wind",
-      "Western"
+      "Western",
+      "Creatures"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_241550",
@@ -8067,9 +8771,11 @@
     "discordLink": "https://www.sakugabooru.com/data/8cc6fb3b1894926e7efeb8c73c4e374d.mp4",
     "tags": [
       "Fire",
-      "Debris"
+      "Debris",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_176108",
@@ -8083,7 +8789,8 @@
       "Fire",
       "Effects"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_260510",
@@ -8098,9 +8805,13 @@
       "Creatures",
       "Liquid",
       "Sparks",
-      "Cgi"
+      "Cgi",
+      "Sword",
+      "Blood",
+      "Animals"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_241707",
@@ -8115,9 +8826,12 @@
       "Explosions",
       "Lightning",
       "Creatures",
-      "Character acting"
+      "Character acting",
+      "Chains",
+      "Magic"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_229301",
@@ -8131,9 +8845,12 @@
       "Fighting",
       "Lightning",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Explosions",
+      "Magic"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_157298",
@@ -8148,9 +8865,11 @@
       "Creatures",
       "Ice",
       "Fabric",
-      "Smears"
+      "Smears",
+      "Punch"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_157318",
@@ -8162,9 +8881,12 @@
     "discordLink": "https://www.sakugabooru.com/data/aaeec7b0ad9b6bfeeccd83721d2af684.mp4",
     "tags": [
       "Fighting",
-      "Smears"
+      "Smears",
+      "Sword",
+      "Eye"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_199617",
@@ -8176,9 +8898,12 @@
     "discordLink": "https://www.sakugabooru.com/data/e2439fbe081f2da6a98f6e05f17e15e5.mp4",
     "tags": [
       "Background animation",
-      "Effects"
+      "Effects",
+      "Eye",
+      "Creatures"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250136",
@@ -8191,9 +8916,11 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Lightning"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_250137",
@@ -8206,9 +8933,11 @@
     "tags": [
       "Fighting",
       "Smears",
-      "Smoke"
+      "Smoke",
+      "Sword"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_131101",
@@ -8222,9 +8951,13 @@
       "Fighting",
       "Rotation",
       "Smears",
-      "Cgi"
+      "Cgi",
+      "Punch",
+      "Blood",
+      "Running"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   },
   {
     "id": "sb_221624",
@@ -8239,8 +8972,11 @@
       "Debris",
       "Liquid",
       "Smears",
-      "Sparks"
+      "Sparks",
+      "Sword",
+      "Jumping"
     ],
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "reviewed": true
   }
 ]
